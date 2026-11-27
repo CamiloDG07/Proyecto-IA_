@@ -360,7 +360,7 @@ día.
 \textbf{Resultado.}
 \begin{itemize}
 \item El \MakeLowercase{\ctMejorRegresor} tiene un MAE de \ctMaeMejor{}
-vehículos por día.
+vehículos por día y un error porcentual mediano de \ctEpmMejor\,\%.
 \item La persistencia tiene \ctMaePersistencia{} y la estacional
 \ctMaeEstacional. El modelo reduce el error un \ctMejoraMae\,\% frente a la
 mejor referencia de la prueba.
@@ -391,7 +391,7 @@ Los cortes son los terciles del entrenamiento y quedan fijos. Mide la demanda
 del tramo, no su saturación; la saturación se trata en la
 Sección~\ref{sec:tiempo}.
 
-Se compararon regresión logística, árbol de decisión y bosque aleatorio, con
+Se compararon regresión logística y árbol de decisión, con
 los mismos predictores y la misma partición. La selección usa el F1 macro en
 la validación.
 
@@ -428,7 +428,8 @@ macro de \ctFunoMejor\,\%.
 modelo es de pocos puntos porque el nivel de un peaje cambia poco de un mes a
 otro.
 \item Convertir en clase la predicción de la regresión da
-\ctExactitudDerivada\,\%, casi lo mismo. Los dos caminos son coherentes.
+\ctExactitudDerivada\,\%, algo más que el clasificador. Los dos caminos son
+coherentes y ambos superan a la persistencia.
 \item Ningún error confunde bajo con alto (\ctErroresExtremos{} casos).
 \end{itemize}
 

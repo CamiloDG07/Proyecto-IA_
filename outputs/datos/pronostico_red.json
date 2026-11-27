@@ -1809,7 +1809,7 @@
      "transito_usado": 6817.6,
      "transito_observado": 7447.7,
      "origen_dato": "prueba",
-     "clase": "alto",
+     "clase": "medio",
      "saturacion": 0.213,
      "tiempo_min": 112.499
     },
@@ -3411,7 +3411,7 @@
      "transito_usado": 6930.9,
      "transito_observado": 5664.9,
      "origen_dato": "prueba",
-     "clase": "medio",
+     "clase": "alto",
      "saturacion": 0.2166,
      "tiempo_min": 24.516
     },

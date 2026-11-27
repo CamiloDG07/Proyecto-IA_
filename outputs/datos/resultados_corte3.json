@@ -230,7 +230,7 @@
    "medio",
    "alto"
   ],
-  "mejor": "Bosque aleatorio",
+  "mejor": "Árbol de decisión",
   "modelos": {
    "Persistencia (clase del mes anterior)": {
     "tipo": "referencia",
@@ -493,96 +493,6 @@
        0,
        32,
        480
-      ]
-     ]
-    }
-   },
-   "Bosque aleatorio": {
-    "tipo": "modelo",
-    "hiperparametros": {
-     "n_estimators": 300,
-     "min_samples_leaf": 5
-    },
-    "combinaciones_probadas": 3,
-    "validacion": {
-     "exactitud": 0.9569313593539704,
-     "f1_macro": 0.9576422779513157,
-     "por_clase": {
-      "bajo": {
-       "precision": 0.9483870967741935,
-       "exhaustividad": 0.9735099337748344,
-       "f1": 0.9607843137254902,
-       "casos": 453
-      },
-      "medio": {
-       "precision": 0.9623352165725048,
-       "exhaustividad": 0.9207207207207208,
-       "f1": 0.9410681399631676,
-       "casos": 555
-      },
-      "alto": {
-       "precision": 0.9591836734693877,
-       "exhaustividad": 0.9832635983263598,
-       "f1": 0.9710743801652892,
-       "casos": 478
-      }
-     },
-     "matriz_confusion": [
-      [
-       441,
-       12,
-       0
-      ],
-      [
-       24,
-       511,
-       20
-      ],
-      [
-       0,
-       8,
-       470
-      ]
-     ]
-    },
-    "prueba": {
-     "exactitud": 0.9453178400546821,
-     "f1_macro": 0.945722404500127,
-     "por_clase": {
-      "bajo": {
-       "precision": 0.9403669724770642,
-       "exhaustividad": 0.9557109557109557,
-       "f1": 0.9479768786127167,
-       "casos": 429
-      },
-      "medio": {
-       "precision": 0.9185606060606061,
-       "exhaustividad": 0.9291187739463601,
-       "f1": 0.9238095238095239,
-       "casos": 522
-      },
-      "alto": {
-       "precision": 0.9779559118236473,
-       "exhaustividad": 0.953125,
-       "f1": 0.9653808110781404,
-       "casos": 512
-      }
-     },
-     "matriz_confusion": [
-      [
-       410,
-       19,
-       0
-      ],
-      [
-       26,
-       485,
-       11
-      ],
-      [
-       0,
-       24,
-       488
       ]
      ]
     }

@@ -134,13 +134,13 @@ def tabla_regresion(d):
         cuerpo.append(
             f"{rotulo} & {miles(m['validacion']['mae'], 1)} & "
             f"{miles(p['mae'], 1)} & {miles(p['rmse'], 1)} & "
-            f"{p['r2']:.4f} \\\\")
+            f"{p['r2']:.4f} & {p['error_porcentual_mediano']:.2f} \\\\")
         if m["tipo"] == "modelo":
             hiper.append(f"{nombre} & {m['combinaciones_probadas']} & "
                          f"{texto_hiper(m['hiperparametros'])} \\\\")
     escribir("tabla_c3_regresion.tex", tabla(
-        ">{\\raggedright\\arraybackslash}p{5.2cm}rrrr",
-        ["Método & MAE val. & MAE & RMSE & $R^2$ \\\\"],
+        ">{\\raggedright\\arraybackslash}p{4.6cm}rrrrr",
+        ["Método & MAE val. & MAE & RMSE & $R^2$ & EPM (\\%) \\\\"],
         cuerpo))
     escribir("tabla_c3_hiper_regresion.tex", tabla(
         "lr>{\\raggedright\\arraybackslash}p{7.2cm}",
@@ -522,7 +522,7 @@ def lecturas(d, c):
         "que ninguna de las dos referencias hace por separado.")
     lectura(
         "clasificacion",
-        "(a) exactitud en la prueba de la referencia, los tres "
+        "(a) exactitud en la prueba de la referencia, los dos "
         "clasificadores y la clase derivada de la regresión; (b) matriz "
         "de confusión del clasificador elegido.",
         f"el {c['MejorClasificador'].lower()} acierta el "
@@ -567,7 +567,8 @@ def lecturas(d, c):
     lectura(
         "t_regresion",
         "una fila por método; MAE val. es el error absoluto medio en la "
-        "validación y las demás columnas son de la prueba.",
+        "validación y las demás columnas son de la prueba; EPM es el error "
+        "porcentual mediano.",
         "los dos modelos superan a las dos referencias en MAE en la "
         f"prueba; el {c['MejorRegresor'].lower()} es el mejor en "
         f"validación y en prueba, con $R^2 = {c['RdosMejor']}$.",

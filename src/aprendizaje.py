@@ -24,7 +24,6 @@ import numpy as np
 import pandas as pd
 from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
-from sklearn.ensemble import RandomForestClassifier
 from sklearn.inspection import permutation_importance
 from sklearn.linear_model import LinearRegression, LogisticRegression
 from sklearn.metrics import (accuracy_score, confusion_matrix, f1_score,
@@ -72,9 +71,6 @@ CLASIFICADORES = {
     "Árbol de decisión": (DecisionTreeClassifier, [
         {"max_depth": p, "min_samples_leaf": h, "random_state": SEMILLA}
         for p in (4, 6, 8, 12, None) for h in (5, 20)]),
-    "Bosque aleatorio": (RandomForestClassifier, [
-        {"n_estimators": 300, "min_samples_leaf": h,
-         "random_state": SEMILLA, "n_jobs": -1} for h in (1, 3, 5)]),
 }
 
 
