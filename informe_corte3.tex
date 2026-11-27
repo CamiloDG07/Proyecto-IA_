@@ -113,7 +113,7 @@ diario de cada peaje y, con él, el tiempo de recorrido de cada tramo.
 \item \textbf{Clasificación de la congestión.} Se predice el nivel de
 tránsito del mes: bajo, medio o alto.
 \item \textbf{Agrupamiento.} Se agrupan los peajes por su perfil de tránsito
-con K-medias y con agrupamiento jerárquico.
+con K-medias.
 \item \textbf{Integración.} Un agente predictivo usa los pronósticos para
 buscar con A* la ruta de menor tiempo estimado, y la aplicación web lo
 muestra sobre el mapa.
@@ -267,16 +267,8 @@ tiene una mediana de \ctTransitoMediano{} vehículos y un máximo de
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=\textwidth]{c3_distribucion.pdf}
-    \caption{Distribución del tránsito diario y estacionalidad. Fuente: elaboración propia}
-    \label{fig:distribucion}
-    \input{outputs/lecturas/lectura_c3_distribucion.tex}
-\end{figure}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\textwidth]{c3_composicion.pdf}
-    \caption{Composición vehicular por año y por peaje. Fuente: elaboración propia}
+    \includegraphics[width=0.85\textwidth]{c3_composicion.pdf}
+    \caption{Composición vehicular por año. Fuente: elaboración propia}
     \label{fig:composicion}
     \input{outputs/lecturas/lectura_c3_composicion.tex}
 \end{figure}
@@ -336,8 +328,7 @@ modelo solo aporta si las supera.
 \section{Regresión}
 \label{sec:regresion}
 
-Se compararon cuatro modelos: regresión lineal, árbol de decisión, bosque
-aleatorio y potenciación del gradiente. El objetivo es el logaritmo del
+Se compararon dos modelos: regresión lineal y árbol de decisión. El objetivo es el logaritmo del
 tránsito diario; las métricas se calculan sobre el tránsito, en vehículos por
 día.
 
@@ -369,26 +360,22 @@ día.
 \textbf{Resultado.}
 \begin{itemize}
 \item El \MakeLowercase{\ctMejorRegresor} tiene un MAE de \ctMaeMejor{}
-vehículos por día y un error porcentual mediano de \ctEpmMejor\,\%.
+vehículos por día.
 \item La persistencia tiene \ctMaePersistencia{} y la estacional
 \ctMaeEstacional. El modelo reduce el error un \ctMejoraMae\,\% frente a la
 mejor referencia de la prueba.
-\item La regresión lineal (\ctMaeLineal) queda por delante del árbol
-(\ctMaeArbol): con rezagos en logaritmo, la relación es casi lineal.
+\item El árbol de decisión (\ctMaeArbol) también supera a las dos
+referencias, pero queda por detrás de la regresión lineal (\ctMaeLineal): con
+rezagos en logaritmo, la relación es casi lineal.
 \end{itemize}
 
 \textbf{Pronóstico a varios meses.} Para los meses posteriores al último dato
 no hay rezagos observados. El pronóstico es recursivo: cada mes predicho
 entra como rezago del siguiente. Se midió lanzándolo al inicio de la prueba
-y comparándolo con lo que pasó después (Figura~\ref{fig:horizonte}).
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\textwidth]{c3_horizonte.pdf}
-    \caption{Error del pronóstico recursivo por horizonte e importancia de las variables. Fuente: elaboración propia}
-    \label{fig:horizonte}
-    \input{outputs/lecturas/lectura_c3_horizonte.tex}
-\end{figure}
+y comparándolo con lo que pasó después: el error porcentual mediano del modelo
+pasa de \ctHorizonteUno\,\% a un mes a \ctHorizonteDoce\,\% a doce, y a ese
+horizonte la referencia estacional (\ctEstacionalDoce\,\%) ya lo alcanza. Por
+eso el pronóstico de la red se rotula como pronóstico.
 
 \section{Clasificación}
 \label{sec:clasificacion}
@@ -414,14 +401,6 @@ la validación.
 \label{tab:clasificacion}
 \small
 \input{outputs/tablas/tabla_c3_clasificacion.tex}
-\end{table}
-
-\begin{table}[H]
-\centering
-\caption{Hiperparámetros elegidos en la validación, clasificación}
-\label{tab:hipercla}
-\small
-\input{outputs/tablas/tabla_c3_hiper_clasificacion.tex}
 \end{table}
 
 \begin{figure}[H]
@@ -470,8 +449,10 @@ Se calcularon dos variables más, el índice de diciembre y enero y el
 crecimiento anual, y no entraron: la primera repite la amplitud estacional y
 la segunda la dominan las series cortas.
 
-\textbf{Métodos.} K-medias y agrupamiento jerárquico con enlace de Ward. El
-número de grupos es el de mayor silueta de K-medias entre 2 y 8.
+\textbf{Método.} K-medias sobre las variables estandarizadas. El número de
+grupos $k$ se elige entre 2 y 8 con dos criterios: el coeficiente de silueta
+(se toma el $k$ de mayor silueta) y el método del codo, que mira la inercia
+según $k$ (Figura~\ref{fig:silueta}).
 
 \begin{figure}[H]
     \centering
@@ -479,14 +460,6 @@ número de grupos es el de mayor silueta de K-medias entre 2 y 8.
     \caption{Silueta e inercia según el número de grupos. Fuente: elaboración propia}
     \label{fig:silueta}
     \input{outputs/lecturas/lectura_c3_silueta.tex}
-\end{figure}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=\textwidth]{c3_grupos.pdf}
-    \caption{Grupos de K-medias en el plano principal y dendrograma de Ward. Fuente: elaboración propia}
-    \label{fig:grupos}
-    \input{outputs/lecturas/lectura_c3_grupos.tex}
 \end{figure}
 
 \begin{table}[H]
@@ -507,11 +480,9 @@ número de grupos es el de mayor silueta de K-medias entre 2 y 8.
 
 \textbf{Resultado.}
 \begin{itemize}
-\item Con $k = \ctKGrupos$ la silueta es \ctSiluetaKmedias{} en K-medias y
-\ctSiluetaJerarquico{} en el jerárquico. Son valores bajos: los peajes forman
-un continuo.
-\item Los dos métodos coinciden con un índice de Rand ajustado de
-\ctRandAjustado.
+\item Con $k = \ctKGrupos$ la silueta es \ctSiluetaKmedias. Es un valor
+bajo, y la inercia baja sin un codo marcado: los peajes forman un continuo y
+los grupos son una división útil, no clases separadas.
 \item El grupo \ctGrupoMayor{} reúne los corredores de mayor tránsito
 (\ctGrupoMayorTransito{} vehículos por día en promedio) y contiene
 \ctGrupoMayorEnRed{} peajes de la red, los de los accesos a Bogotá.
@@ -522,15 +493,37 @@ un continuo.
 \section{Tiempo de recorrido}
 \label{sec:tiempo}
 
-El tiempo de un tramo se estima con la función BPR~\cite{bpr}:
+El modelo de aprendizaje no predice tiempos: predice el tránsito diario de
+cada peaje. El tiempo de cada tramo se obtiene después con la función
+BPR~\cite{bpr}, que está en \texttt{src/modelo\_tiempo.py}.
+
+\textbf{Cómo se pasa de la salida del modelo al tiempo.}
+\begin{enumerate}
+\item \textbf{Tránsito predicho.} La regresión entrega el tránsito diario del
+peaje del tramo para el mes pedido.
+\item \textbf{Volumen en hora pico.} Se convierte con un factor de hora pico
+$K$: $v = K \cdot \text{tránsito diario}$, en vehículos por hora.
+\item \textbf{Tiempo del tramo.} Se calcula con la función BPR:
 \[
 t = t_{\text{libre}}\left(1 + \alpha\left(\frac{v}{c}\right)^{\beta}\right),
-\qquad t_{\text{libre}} = \frac{d}{v_{\text{libre}}},
-\qquad v = K \cdot \text{tránsito diario}
+\qquad t_{\text{libre}} = \frac{d}{v_{\text{libre}}}
 \]
-donde $d$ es la distancia del tramo, $c$ la capacidad de la calzada y $K$ el
-factor de hora pico. Está en \texttt{src/modelo\_tiempo.py} y sus insumos en
-\texttt{config\_tiempo.json} (Tabla~\ref{tab:supuestos}).
+donde $d$ es la distancia del tramo y $c$ la capacidad de su calzada.
+\item \textbf{Tiempo de la ruta.} Es la suma de los tiempos de sus tramos, y
+es el costo que minimiza el A* del agente.
+\end{enumerate}
+
+\textbf{Tiempo de congestión.} Es la demora del tramo:
+$t - t_{\text{libre}}$. Crece con la saturación $v/c$ y vale cero cuando el
+tramo está vacío. La demora de una ruta es la suma de las demoras de sus
+tramos. En el caso central de \ctMesEjemplo{} la ruta de \ctCasoKm{} km tarda
+\ctCasoTiempo, de los cuales \ctCasoLibre{} son tiempo libre: la demora es de
+\ctCasoDemora{} minutos.
+
+\textbf{Qué es dato y qué es supuesto.} La distancia (INVÍAS), el tránsito
+(ANI) y el tipo de calzada son datos. La velocidad libre, $\alpha$, $\beta$,
+el factor de hora pico y las dos capacidades son supuestos del equipo
+(Tabla~\ref{tab:supuestos}), declarados en \texttt{config\_tiempo.json}.
 
 \begin{table}[H]
 \centering
@@ -539,26 +532,6 @@ factor de hora pico. Está en \texttt{src/modelo\_tiempo.py} y sus insumos en
 \small
 \input{outputs/tablas/tabla_c3_supuestos.tex}
 \end{table}
-
-\textbf{Qué es dato y qué es supuesto.}
-\begin{itemize}
-\item \textbf{Datos:} la distancia (INVÍAS, con el piso geodésico del
-Corte 2), el tránsito (ANI) y el tipo de calzada. La doble calzada sale de
-los datos del proyecto: INVÍAS digitaliza las dos calzadas y la razón entre
-la longitud digitalizada y la registrada queda en la banda que el Corte 1
-verificó. Hay \ctTramosDobleCalzada{} tramos de doble calzada.
-\item \textbf{Supuestos:} la velocidad libre de \ctVelocidadLibre{} km/h (la
-misma del visualizador del Corte 2), $\alpha$, $\beta$, el factor de hora
-pico y las dos capacidades.
-\end{itemize}
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.95\textwidth]{c3_saturacion.pdf}
-    \caption{Saturación en la hora pico de los tramos de la red. Fuente: elaboración propia}
-    \label{fig:saturacion}
-    \input{outputs/lecturas/lectura_c3_saturacion.tex}
-\end{figure}
 
 \begin{table}[H]
 \centering
@@ -571,14 +544,15 @@ pico y las dos capacidades.
 \textbf{Resultado.}
 \begin{itemize}
 \item La mayor demora de un tramo en un mes es de \ctDemoraMaxima{} minutos,
-en \ctTramoDemoraMaxima{} en \ctMesDemoraMaxima.
+en \ctTramoDemoraMaxima{} en \ctMesDemoraMaxima; la saturación máxima es
+\ctSaturacionMaxima.
 \item En los \ctCasosTiempo{} casos tramo-mes de la prueba, el tiempo
 calculado con el tránsito predicho difiere del calculado con el tránsito
 observado en \ctMaeTiempo{} minutos en promedio y \ctErrorMaximoTiempo{} como
 máximo.
-\item El error es pequeño porque el tiempo depende poco del tránsito en este
-rango de saturación, no porque la predicción del tiempo sea difícil de
-fallar. Con promedios mensuales, el tiempo estimado es casi el tiempo libre.
+\item El error es pequeño porque con promedios mensuales el tiempo estimado
+es casi el tiempo libre, no porque la predicción del tiempo sea difícil de
+fallar.
 \end{itemize}
 
 \section{Integración}
@@ -770,13 +744,12 @@ un dato real de tránsito (ANI, \ctFilasCrudas{} filas) y una estimación de
 tiempo con supuestos declarados, en lugar de datos simulados.
 \item La regresión predice el tránsito del mes siguiente con un MAE de
 \ctMaeMejor{} vehículos por día, un \ctMejoraMae\,\% menos que la
-persistencia. Los cuatro modelos superan a las dos referencias.
+persistencia. Los dos modelos superan a las dos referencias.
 \item La clasificación del nivel de tránsito acierta el
 \ctExactitudMejor\,\% frente al \ctExactitudPersistencia\,\% de la
 persistencia. La ganancia es corta porque el nivel de un corredor es estable.
-\item El agrupamiento da \ctKGrupos{} grupos coherentes entre K-medias y el
-jerárquico (Rand ajustado de \ctRandAjustado), con silueta baja
-(\ctSiluetaKmedias).
+\item El agrupamiento con K-medias da \ctKGrupos{} grupos, elegidos con la
+silueta y el codo; la silueta es baja (\ctSiluetaKmedias).
 \item Con promedios mensuales la saturación máxima es \ctSaturacionMaxima{} y
 la demora no pasa de \ctDemoraMaxima{} minutos por tramo. La ruta de menor
 tiempo coincide con la de menor distancia; el aporte del aprendizaje al

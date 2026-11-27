@@ -573,7 +573,6 @@ def _leer_grupos():
     with open(ruta, encoding="utf-8", newline="") as f:
         return [{"peaje": fila["peaje"],
                  "grupo": int(fila["grupo_k_medias"]),
-                 "grupo_jerarquico": int(fila["grupo_jerarquico"]),
                  **{c: float(fila[c]) for c in numericas}}
                 for fila in csv.DictReader(f)]
 
@@ -598,8 +597,7 @@ def validar_mes(mes):
 def api_aprendizaje_resumen():
     exigir_aprendizaje()
     r = RESULTADOS_ML
-    agrupamiento = {c: v for c, v in r["agrupamiento"].items()
-                    if c != "enlace_ward"}
+    agrupamiento = r["agrupamiento"]
     peajes_red = sorted({normalizar(t["peaje"])
                          for t in PRONOSTICO["tramos"] if t["id_peaje"]})
     return {

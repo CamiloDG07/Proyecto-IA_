@@ -191,9 +191,9 @@ El Corte 3 agrega el tránsito real de los peajes (ANI, Tráfico Vehicular, conj
 | Parte | Qué hace | Archivo |
 |---|---|---|
 | Depuración | Deja una fila por peaje y mes, quita meses sin operación y parciales, y agrega los rezagos | `src/datos_trafico.py` |
-| Regresión | Predice el tránsito diario del mes siguiente (regresión lineal, árbol, bosque aleatorio y potenciación del gradiente, contra dos referencias) | `src/aprendizaje.py` |
+| Regresión | Predice el tránsito diario del mes siguiente (regresión lineal y árbol, contra dos referencias) | `src/aprendizaje.py` |
 | Clasificación | Predice el nivel de tránsito del mes: bajo, medio o alto (regresión logística, árbol y bosque aleatorio, contra la persistencia) | `src/aprendizaje.py` |
-| Agrupamiento | Agrupa los peajes por su perfil con K-medias y con agrupamiento jerárquico | `src/aprendizaje.py` |
+| Agrupamiento | Agrupa los peajes por su perfil con K-medias (silueta y codo) | `src/aprendizaje.py` |
 | Tiempo estimado | Función BPR alimentada con el tránsito; sus insumos están en `config_tiempo.json` | `src/modelo_tiempo.py` |
 | Integración | Agente que busca con A* la ruta de menor tiempo estimado en un mes y avisa los tramos con tránsito alto | `src/agente_predictivo.py` |
 | Aplicación web | Página «Aprendizaje automático» del visualizador (`/aprendizaje`) | `visualizador/` |

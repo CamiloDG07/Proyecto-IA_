@@ -13,7 +13,7 @@ que es el indicador de congestión del proyecto. Los cortes son los terciles
 del tránsito diario en el conjunto de entrenamiento y quedan fijos.
 
 Agrupamiento. Agrupa los peajes por su perfil (volumen, composición y
-estacionalidad) con K-medias y con agrupamiento jerárquico.
+estacionalidad) con K-medias.
 
 Partición temporal, sin barajar: entrenamiento hasta mayo de 2024,
 validación de junio de 2024 a mayo de 2025 (elige los hiperparámetros) y
@@ -22,15 +22,12 @@ se evalúa en la prueba se ajusta con entrenamiento más validación.
 """
 import numpy as np
 import pandas as pd
-from scipy.cluster.hierarchy import linkage
-from sklearn.cluster import AgglomerativeClustering, KMeans
+from sklearn.cluster import KMeans
 from sklearn.decomposition import PCA
-from sklearn.ensemble import (HistGradientBoostingRegressor,
-                              RandomForestClassifier, RandomForestRegressor)
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.inspection import permutation_importance
 from sklearn.linear_model import LinearRegression, LogisticRegression
-from sklearn.metrics import (accuracy_score, adjusted_rand_score,
-                             confusion_matrix, f1_score,
+from sklearn.metrics import (accuracy_score, confusion_matrix, f1_score,
                              mean_absolute_error, mean_squared_error,
                              precision_recall_fscore_support, r2_score,
                              silhouette_score)
@@ -62,13 +59,6 @@ REGRESORES = {
     "Árbol de decisión": (DecisionTreeRegressor, [
         {"max_depth": p, "min_samples_leaf": h, "random_state": SEMILLA}
         for p in (4, 6, 8, 12, None) for h in (5, 20)]),
-    "Bosque aleatorio": (RandomForestRegressor, [
-        {"n_estimators": 300, "min_samples_leaf": h, "max_features": c,
-         "random_state": SEMILLA, "n_jobs": -1}
-        for h in (1, 3, 5) for c in (1.0, 0.5)]),
-    "Potenciación del gradiente": (HistGradientBoostingRegressor, [
-        {"learning_rate": t, "max_iter": n, "random_state": SEMILLA}
-        for t in (0.05, 0.1) for n in (200, 400)]),
 }
 
 
@@ -407,26 +397,22 @@ def perfil_peajes(tabla):
 
 
 def agrupar(perfil):
-    """K-medias y jerárquico (Ward) sobre el perfil estandarizado.
+    """K-medias sobre el perfil estandarizado.
 
     k se elige con la mayor silueta de K-medias en RANGO_K. Devuelve el
     perfil con las etiquetas y las dos componentes principales, y un
-    resumen con la curva de silueta e inercia, la comparación entre los
-    dos métodos y la matriz de enlace del dendrograma.
+    resumen con la curva de silueta e inercia.
     """
     x = StandardScaler().fit_transform(perfil[list(VARIABLES_PERFIL)])
     curva = []
     for k in RANGO_K:
         km = KMeans(n_clusters=k, n_init=20, random_state=SEMILLA).fit(x)
-        ward = AgglomerativeClustering(n_clusters=k, linkage="ward").fit(x)
         curva.append({
             "k": k, "inercia": float(km.inertia_),
             "silueta_k_medias": float(silhouette_score(x, km.labels_)),
-            "silueta_jerarquico": float(silhouette_score(x, ward.labels_)),
         })
     k = max(curva, key=lambda c: c["silueta_k_medias"])["k"]
     km = KMeans(n_clusters=k, n_init=20, random_state=SEMILLA).fit(x)
-    ward = AgglomerativeClustering(n_clusters=k, linkage="ward").fit(x)
     # grupos numerados de mayor a menor tránsito medio
     orden = (perfil.assign(g=km.labels_).groupby("g")
              ["transito_diario_medio"].mean()
@@ -436,19 +422,15 @@ def agrupar(perfil):
     plano = pca.transform(x)
     salida = perfil.copy()
     salida["grupo_k_medias"] = [nuevo[e] for e in km.labels_]
-    salida["grupo_jerarquico"] = ward.labels_ + 1
     salida["componente_1"] = plano[:, 0]
     salida["componente_2"] = plano[:, 1]
     resumen = {
         "peajes": int(len(perfil)), "variables": list(VARIABLES_PERFIL),
         "k": int(k), "curva": curva,
-        "indice_rand_ajustado": float(adjusted_rand_score(
-            km.labels_, ward.labels_)),
         "varianza_explicada_plano": [float(v) for v in
                                      pca.explained_variance_ratio_],
         "cargas_componentes": {
             v: [float(pca.components_[0][i]), float(pca.components_[1][i])]
             for i, v in enumerate(VARIABLES_PERFIL)},
-        "enlace_ward": linkage(x, method="ward").tolist(),
     }
     return salida, resumen

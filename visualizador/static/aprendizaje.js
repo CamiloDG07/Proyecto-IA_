@@ -311,8 +311,7 @@ function pintarAgrupamiento() {
   const curva = a.curva.find((c) => c.k === a.k);
   $("tab-agrupamiento").innerHTML = `
     <p class="parrafo">${a.peajes} peajes agrupados por volumen, participación de carga y de buses y amplitud estacional.
-    K-medias con k = ${a.k} (silueta ${fmt(curva.silueta_k_medias, 3)}); el jerárquico de Ward con el mismo k da
-    ${fmt(curva.silueta_jerarquico, 3)} y un índice de Rand ajustado de ${fmt(a.indice_rand_ajustado, 2)} frente a K-medias.
+    K-medias con k = ${a.k}, el de mayor silueta (${fmt(curva.silueta_k_medias, 3)}).
     La silueta es baja: los peajes forman un continuo más que grupos separados.</p>
     <div class="tabla-scroll tabla-libre"><table><thead><tr><th>Grupo</th><th class="n">Peajes</th>
       <th class="n">Tránsito medio (veh/día)</th><th class="n">Carga (%)</th><th class="n">Buses (%)</th>

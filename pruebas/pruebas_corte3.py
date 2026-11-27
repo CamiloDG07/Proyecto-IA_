@@ -145,10 +145,8 @@ def prueba_resultados(r):
     agr = r["agrupamiento"]
     grupos = pd.read_csv(SALIDA / "agrupamiento_peajes.csv")
     verificar(len(grupos) == agr["peajes"]
-              and grupos["grupo_k_medias"].nunique() == agr["k"]
-              and grupos["grupo_jerarquico"].nunique() == agr["k"],
-              f"{agr['peajes']} peajes en {agr['k']} grupos con los dos "
-              "métodos")
+              and grupos["grupo_k_medias"].nunique() == agr["k"],
+              f"{agr['peajes']} peajes en {agr['k']} grupos de K-medias")
     medias = grupos.groupby("grupo_k_medias")[
         "transito_diario_medio"].mean()
     verificar(medias.is_monotonic_decreasing,
@@ -245,7 +243,6 @@ def prueba_api(p):
     from pruebas_visualizador import get, ok as pedir_ok
     resumen = pedir_ok("/api/aprendizaje/resumen")
     verificar(resumen["meses_pronostico"] == p["meses_pronostico"]
-              and "enlace_ward" not in resumen["agrupamiento"]
               and len(resumen["grupos"]) == resumen["agrupamiento"]["peajes"],
               "/api/aprendizaje/resumen entrega métricas, meses y grupos")
     mes = p["meses_pronostico"][6]

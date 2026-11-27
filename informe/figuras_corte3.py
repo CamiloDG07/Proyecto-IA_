@@ -21,12 +21,10 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
-from scipy.cluster.hierarchy import dendrogram  # noqa: E402
 
 import agente_predictivo  # noqa: E402
 import mapa_geografico as mg  # noqa: E402
 from build_graph import construir_grafo  # noqa: E402
-from modelo_tiempo import normalizar  # noqa: E402
 from rutas import SALIDA  # noqa: E402
 
 ANCHO = mg.ANCHO_IN
@@ -36,8 +34,6 @@ AZUL, NARANJA = mg.AZUL, mg.NARANJA
 VERDE, AMARILLO, MORADO = "#1baf7a", "#eda100", "#7a5cc9"
 GRIS = mg.GRIS_VIA
 COLOR_NIVEL = {"bajo": VERDE, "medio": AMARILLO, "alto": NARANJA}
-COLOR_GRUPO = [AZUL, NARANJA, VERDE, AMARILLO, MORADO, GRIS, TINTA,
-               "#c0504d"]
 COLOR_ESTADO = {"vigente": AZUL, "historico": AMARILLO, "sin_dato": GRIS}
 ROTULO_ESTADO = {"vigente": "Serie vigente (hasta mayo de 2026)",
                  "historico": "Serie terminada",
@@ -110,44 +106,11 @@ def fig_serie(d):
     return fig
 
 
-def fig_distribucion(d):
-    tabla = d["tabla"]
-    cortes = d["resultados"]["clasificacion"]["cortes"]
-    fig, (a, b) = plt.subplots(1, 2, figsize=(ANCHO, 2.9))
-    limites = np.logspace(np.log10(tabla["transito_diario"].min()),
-                          np.log10(tabla["transito_diario"].max()), 45)
-    a.hist(tabla["transito_diario"], bins=limites, color=AZUL, alpha=0.85)
-    a.set_xscale("log")
-    for corte in cortes:
-        a.axvline(corte, color=NARANJA, lw=1.2, ls="--")
-    a.set_xlabel("Tránsito diario del peaje en el mes (veh/día)")
-    a.set_ylabel("Filas peaje-mes")
-    a.set_title("(a) Distribución y cortes de nivel")
-    util = tabla[tabla["anio"] != 2020].copy()
-    completos = util.groupby(["id_peaje", "anio"])["mes"].transform("count")
-    util = util[completos == 12]
-    util["indice"] = util["transito_diario"] / util.groupby(
-        ["id_peaje", "anio"])["transito_diario"].transform("mean")
-    cajas = [util.loc[util["mes_del_anio"] == m, "indice"]
-             for m in range(1, 13)]
-    b.boxplot(cajas, showfliers=False, widths=0.6,
-              medianprops=dict(color=NARANJA, lw=1.4),
-              boxprops=dict(color=TINTA_2), whiskerprops=dict(color=TINTA_2),
-              capprops=dict(color=TINTA_2))
-    b.axhline(1, color=TINTA_2, lw=0.8)
-    b.set_xticks(range(1, 13), ABREVIADO)
-    b.set_ylabel("Tránsito del mes / media del año")
-    b.set_title("(b) Estacionalidad")
-    fig.tight_layout()
-    return fig
-
-
 def fig_composicion(d):
-    tabla = d["tabla"]
-    anual = tabla.groupby("anio")[["livianos", "buses", "carga",
-                                   "unica"]].sum()
+    anual = d["tabla"].groupby("anio")[["livianos", "buses", "carga",
+                                        "unica"]].sum()
     partes = 100 * anual.div(anual.sum(axis=1), axis=0)
-    fig, (a, b) = plt.subplots(1, 2, figsize=(ANCHO, 2.9))
+    fig, a = plt.subplots(figsize=(ANCHO, 2.9))
     base = np.zeros(len(partes))
     for columna, nombre, color in (
             ("livianos", "Livianos (I)", AZUL), ("buses", "Buses (II)",
@@ -159,17 +122,8 @@ def fig_composicion(d):
         base += partes[columna].to_numpy()
     a.set_ylabel("Participación en el tránsito (%)")
     a.set_xlabel("Año")
-    a.set_title("(a) Composición por año")
-    a.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=2,
+    a.legend(loc="upper center", bbox_to_anchor=(0.5, -0.24), ncol=4,
              frameon=False)
-    por_peaje = tabla.groupby("id_peaje").apply(
-        lambda g: 100 * g["carga"].sum() / g["transito_mes"].sum(),
-        include_groups=False)
-    b.hist(por_peaje, bins=25, color=NARANJA, alpha=0.85)
-    b.axvline(por_peaje.median(), color=TINTA, lw=1.2, ls="--")
-    b.set_xlabel("Participación de la carga en el peaje (%)")
-    b.set_ylabel("Peajes")
-    b.set_title("(b) Carga por peaje")
     fig.tight_layout()
     return fig
 
@@ -319,34 +273,6 @@ ROTULO_VARIABLE = {
     "participacion_carga_rezago_1": "Participación de la carga"}
 
 
-def fig_horizonte(d):
-    r = d["resultados"]["regresion"]
-    curva = pd.DataFrame(r["error_por_horizonte"])
-    fig, (a, b) = plt.subplots(1, 2, figsize=(ANCHO, 2.9))
-    for columna, nombre, color, estilo, marca in (
-            ("persistencia", "Persistencia", GRIS, "--", "s"),
-            ("estacional", "Estacional", VERDE, ":", "^"),
-            ("modelo", "Modelo recursivo", NARANJA, "-", "o")):
-        a.plot(curva["horizonte"], curva[columna], color=color, ls=estilo,
-               marker=marca, ms=3, lw=1.4, label=nombre)
-    a.set_xticks(range(1, 13))
-    a.set_ylim(0, 1.45 * curva[["persistencia", "estacional",
-                                "modelo"]].to_numpy().max())
-    a.set_xlabel("Horizonte del pronóstico (meses)")
-    a.set_ylabel("Error porcentual mediano (%)")
-    a.set_title("(a) Pronóstico recursivo de 12 meses")
-    a.legend(framealpha=0.95)
-    nombres = list(r["importancias"])[::-1]
-    b.barh([ROTULO_VARIABLE[n] for n in nombres],
-           [r["importancias"][n] for n in nombres], color=AZUL)
-    b.set_xscale("log")
-    b.set_xlabel("Aumento del MAE al permutar (log)")
-    b.set_title("(b) Importancia por permutación")
-    b.grid(axis="y", visible=False)
-    fig.tight_layout()
-    return fig
-
-
 def fig_clasificacion(d):
     c = d["resultados"]["clasificacion"]
     fig, (a, b) = plt.subplots(1, 2, figsize=(ANCHO, 2.9),
@@ -389,15 +315,12 @@ def fig_silueta(d):
     curva = pd.DataFrame(a_["curva"])
     fig, (a, b) = plt.subplots(1, 2, figsize=(ANCHO, 2.7))
     a.plot(curva["k"], curva["silueta_k_medias"], color=AZUL, marker="o",
-           ms=3.5, label="K-medias")
-    a.plot(curva["k"], curva["silueta_jerarquico"], color=NARANJA,
-           marker="s", ms=3.5, ls="--", label="Jerárquico (Ward)")
+           ms=3.5)
     a.axvline(a_["k"], color=TINTA_2, lw=0.8, ls=":")
     a.set_ylim(bottom=0)
     a.set_xlabel("Número de grupos (k)")
     a.set_ylabel("Coeficiente de silueta")
     a.set_title("(a) Silueta")
-    a.legend(framealpha=0.95)
     b.plot(curva["k"], curva["inercia"], color=AZUL, marker="o", ms=3.5)
     b.axvline(a_["k"], color=TINTA_2, lw=0.8, ls=":")
     b.set_xlabel("Número de grupos (k)")
@@ -407,71 +330,7 @@ def fig_silueta(d):
     return fig
 
 
-def fig_grupos(d):
-    grupos = d["grupos"]
-    resumen = d["resultados"]["agrupamiento"]
-    de_red = {normalizar(t["peaje"]) for t in _tramos_con_serie(d)}
-    es_red = grupos["peaje"].map(normalizar).isin(de_red)
-    fig, (a, b) = plt.subplots(1, 2, figsize=(ANCHO, 3.2))
-    for g in sorted(grupos["grupo_k_medias"].unique()):
-        parte = grupos[grupos["grupo_k_medias"] == g]
-        a.scatter(parte["componente_1"], parte["componente_2"], s=14,
-                  color=COLOR_GRUPO[g - 1], alpha=0.75, lw=0,
-                  label=f"Grupo {g} ({len(parte)})")
-    a.scatter(grupos.loc[es_red, "componente_1"],
-              grupos.loc[es_red, "componente_2"], s=34, facecolors="none",
-              edgecolors=TINTA, lw=0.9, label="Peaje de la red")
-    varianza = resumen["varianza_explicada_plano"]
-    a.set_xlabel(f"Componente 1 ({100 * varianza[0]:.0f} % de la varianza)")
-    a.set_ylabel(f"Componente 2 ({100 * varianza[1]:.0f} %)")
-    a.set_title("(a) K-medias en el plano principal")
-    a.legend(framealpha=0.95, loc="best")
-    enlace = np.array(resumen["enlace_ward"])
-    corte = (enlace[-resumen["k"], 2] + enlace[-resumen["k"] + 1, 2]) / 2
-    dendrogram(enlace, ax=b, no_labels=True, color_threshold=corte,
-               above_threshold_color=TINTA_2)
-    b.axhline(corte, color=NARANJA, lw=1, ls="--")
-    b.set_ylabel("Distancia de enlace (Ward)")
-    b.set_xlabel(f"Peajes ({resumen['peajes']})")
-    b.set_title(f"(b) Dendrograma, corte en k = {resumen['k']}")
-    b.grid(False)
-    fig.tight_layout()
-    return fig
-
-
 # -------------------------------------------------------- integración
-def fig_saturacion(d):
-    tiempos = d["tiempos"].copy()
-    tiempos["tramo"] = tiempos["origen"] + " - " + tiempos["destino"]
-    orden = tiempos.groupby("tramo")["saturacion"].median().sort_values()
-    doble = tiempos.groupby("tramo")["doble_calzada"].first()
-    fig, ax = plt.subplots(figsize=(ANCHO, 4.3))
-    cajas = ax.boxplot([tiempos.loc[tiempos["tramo"] == t, "saturacion"]
-                        for t in orden.index], orientation="horizontal",
-                       widths=0.6,
-                       patch_artist=True, showfliers=True,
-                       flierprops=dict(marker=".", ms=2, mec=TINTA_2),
-                       medianprops=dict(color=TINTA, lw=1.1))
-    for caja, tramo in zip(cajas["boxes"], orden.index):
-        caja.set(facecolor=AZUL if doble[tramo] else AMARILLO, alpha=0.8,
-                 edgecolor=TINTA_2)
-    ax.set_yticks(range(1, len(orden) + 1), orden.index)
-    ax.axvline(1, color=NARANJA, lw=1.2, ls="--")
-    ax.set_xlim(0, 1.05)
-    ax.set_xlabel("Saturación en la hora pico (volumen / capacidad), "
-                  "todos los meses observados")
-    ax.grid(axis="y", visible=False)
-    ax.legend(handles=[
-        plt.Rectangle((0, 0), 1, 1, fc=AZUL, alpha=0.8,
-                      label="Doble calzada"),
-        plt.Rectangle((0, 0), 1, 1, fc=AMARILLO, alpha=0.8,
-                      label="Calzada sencilla"),
-        Line2D([0], [0], color=NARANJA, ls="--", label="Capacidad")],
-        loc="lower right", framealpha=0.95)
-    fig.tight_layout()
-    return fig
-
-
 def fig_pronostico_red(d):
     tabla = d["tabla"]
     tramos = [t for t in _tramos_con_serie(d) if t["estado"] == "vigente"]
@@ -538,13 +397,12 @@ def fig_mapa_nivel(d):
 
 
 FIGURAS = {
-    "c3_serie": fig_serie, "c3_distribucion": fig_distribucion,
-    "c3_composicion": fig_composicion, "c3_correlacion": fig_correlacion,
+    "c3_serie": fig_serie, "c3_composicion": fig_composicion,
+    "c3_correlacion": fig_correlacion,
     "c3_series_red": fig_series_red, "c3_mapa_cobertura": fig_mapa_cobertura,
-    "c3_regresion": fig_regresion, "c3_horizonte": fig_horizonte,
-    "c3_clasificacion": fig_clasificacion, "c3_silueta": fig_silueta,
-    "c3_grupos": fig_grupos, "c3_saturacion": fig_saturacion,
-    "c3_pronostico_red": fig_pronostico_red, "c3_mapa_nivel": fig_mapa_nivel,
+    "c3_regresion": fig_regresion, "c3_clasificacion": fig_clasificacion,
+    "c3_silueta": fig_silueta, "c3_pronostico_red": fig_pronostico_red,
+    "c3_mapa_nivel": fig_mapa_nivel,
 }
 
 

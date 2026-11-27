@@ -134,13 +134,13 @@ def tabla_regresion(d):
         cuerpo.append(
             f"{rotulo} & {miles(m['validacion']['mae'], 1)} & "
             f"{miles(p['mae'], 1)} & {miles(p['rmse'], 1)} & "
-            f"{p['r2']:.4f} & {p['error_porcentual_mediano']:.2f} \\\\")
+            f"{p['r2']:.4f} \\\\")
         if m["tipo"] == "modelo":
             hiper.append(f"{nombre} & {m['combinaciones_probadas']} & "
                          f"{texto_hiper(m['hiperparametros'])} \\\\")
     escribir("tabla_c3_regresion.tex", tabla(
-        ">{\\raggedright\\arraybackslash}p{4.6cm}rrrrr",
-        ["Método & MAE val. & MAE & RMSE & $R^2$ & EPM (\\%) \\\\"],
+        ">{\\raggedright\\arraybackslash}p{5.2cm}rrrr",
+        ["Método & MAE val. & MAE & RMSE & $R^2$ \\\\"],
         cuerpo))
     escribir("tabla_c3_hiper_regresion.tex", tabla(
         "lr>{\\raggedright\\arraybackslash}p{7.2cm}",
@@ -149,7 +149,7 @@ def tabla_regresion(d):
 
 def tabla_clasificacion(d):
     c = d["resultados"]["clasificacion"]
-    cuerpo, hiper = [], []
+    cuerpo = []
     for nombre, m in c["modelos"].items():
         p = m["prueba"]
         rotulo = nombre + (" (elegido)" if nombre == c["mejor"] else "")
@@ -158,16 +158,10 @@ def tabla_clasificacion(d):
         cuerpo.append(f"{rotulo} & {validacion} & "
                       f"{100 * p['exactitud']:.2f} & "
                       f"{100 * p['f1_macro']:.2f} \\\\")
-        if m["tipo"] == "modelo":
-            hiper.append(f"{nombre} & {m['combinaciones_probadas']} & "
-                         f"{texto_hiper(m['hiperparametros'])} \\\\")
     escribir("tabla_c3_clasificacion.tex", tabla(
         ">{\\raggedright\\arraybackslash}p{6.2cm}rrr",
         ["Método & F1 macro val. (\\%) & Exactitud (\\%) & "
          "F1 macro (\\%) \\\\"], cuerpo))
-    escribir("tabla_c3_hiper_clasificacion.tex", tabla(
-        "lr>{\\raggedright\\arraybackslash}p{7.2cm}",
-        ["Modelo & Combinaciones & Hiperparámetros elegidos \\\\"], hiper))
     por_clase = c["modelos"][c["mejor"]]["prueba"]["por_clase"]
     escribir("tabla_c3_por_clase.tex", tabla(
         "lrrrr",
@@ -413,8 +407,6 @@ def cifras(d, casos):
         "PeajesAgrupados": str(agr["peajes"]),
         "KGrupos": str(agr["k"]),
         "SiluetaKmedias": f"{k['silueta_k_medias']:.3f}",
-        "SiluetaJerarquico": f"{k['silueta_jerarquico']:.3f}",
-        "RandAjustado": f"{agr['indice_rand_ajustado']:.2f}",
         "VarianzaPlano":
             f"{100 * sum(agr['varianza_explicada_plano']):.0f}",
         "GrupoMayor": str(mayor["grupo"]),
@@ -479,25 +471,11 @@ def lecturas(d, c):
         "de la fuente, por eso los modelos trabajan por peaje y no con el "
         "total.")
     lectura(
-        "distribucion",
-        "(a) histograma del tránsito diario de las "
-        f"{c['FilasDepuradas']} filas peaje-mes, en escala logarítmica, "
-        "con los dos cortes de nivel; (b) tránsito de cada mes dividido "
-        "por la media de su año, por mes calendario.",
-        f"los cortes están en {c['CorteBajo']} y {c['CorteAlto']} "
-        "vehículos por día; diciembre y enero quedan por encima de 1 y "
-        "febrero y mayo por debajo.",
-        "los cortes son los terciles del entrenamiento; la estacionalidad "
-        "justifica usar el mes del año y el rezago de 12 meses como "
-        "predictores.")
-    lectura(
         "composicion",
-        "(a) participación de cada grupo vehicular en el tránsito de cada "
-        "año; (b) histograma de la participación de la carga por peaje.",
+        "participación de cada grupo vehicular en el tránsito de cada año.",
         f"en todo el periodo los livianos son el {c['PctLivianos']}\\,\\%, "
         f"los buses el {c['PctBuses']}\\,\\% y la carga el "
-        f"{c['PctCarga']}\\,\\%; entre peajes la carga varía mucho más que "
-        "entre años.",
+        f"{c['PctCarga']}\\,\\%; la mezcla cambia poco de un año a otro.",
         "la composición distingue corredores y por eso entra al "
         "agrupamiento; como cambia poco de un mes a otro, pesa poco en la "
         "regresión.")
@@ -534,7 +512,7 @@ def lecturas(d, c):
     lectura(
         "regresion",
         "(a) error absoluto medio en la prueba de las dos referencias "
-        "(gris) y de los cuatro modelos; (b) tránsito real contra "
+        "(gris) y de los dos modelos; (b) tránsito real contra "
         "predicho del modelo elegido, en escala logarítmica.",
         f"el {c['MejorRegresor'].lower()} tiene el menor error, "
         f"{c['MaeMejor']} vehículos por día, un {c['MejoraMae']}\\,\\% "
@@ -542,18 +520,6 @@ def lecturas(d, c):
         "siguen la diagonal en todo el rango.",
         "el modelo combina el nivel reciente con la estacionalidad, algo "
         "que ninguna de las dos referencias hace por separado.")
-    lectura(
-        "horizonte",
-        "(a) error porcentual mediano del pronóstico recursivo lanzado al "
-        "inicio de la prueba, por horizonte, frente a las dos "
-        "referencias; (b) aumento del error al permutar cada variable.",
-        f"el error del modelo pasa de {c['HorizonteUno']}\\,\\% a un mes a "
-        f"{c['HorizonteDoce']}\\,\\% a doce; es el menor de los tres en "
-        f"{c['HorizontesGana']} de los 12 horizontes. La variable que más "
-        f"pesa es el {c['PrimeraVariable']}.",
-        "al encadenar predicciones el error se acumula, y a varios meses "
-        "la referencia estacional alcanza al modelo; por eso el "
-        "pronóstico de la red se rotula como tal.")
     lectura(
         "clasificacion",
         "(a) exactitud en la prueba de la referencia, los tres "
@@ -568,36 +534,14 @@ def lecturas(d, c):
         "está cerca de un corte.")
     lectura(
         "silueta",
-        "(a) coeficiente de silueta de K-medias y del jerárquico para "
-        "cada número de grupos; (b) inercia de K-medias.",
+        "(a) coeficiente de silueta de K-medias para cada número de "
+        "grupos; (b) inercia de K-medias (codo).",
         f"la mayor silueta de K-medias está en k = {c['KGrupos']} "
         f"({c['SiluetaKmedias']}); la curva es casi plana y la inercia no "
         "tiene un codo marcado.",
         "una silueta cercana a 0.27 indica grupos que se tocan: los "
         "peajes forman un continuo y los grupos son una división útil, "
         "no clases separadas.")
-    lectura(
-        "grupos",
-        f"(a) los {c['PeajesAgrupados']} peajes en el plano de las dos "
-        "componentes principales, con el grupo de K-medias; el borde "
-        "negro marca los peajes de la red; (b) dendrograma del "
-        "agrupamiento jerárquico con el corte.",
-        f"el plano recoge el {c['VarianzaPlano']}\\,\\% de la varianza; "
-        f"los dos métodos coinciden con un índice de Rand ajustado de "
-        f"{c['RandAjustado']}.",
-        "que dos métodos distintos lleguen a grupos parecidos respalda la "
-        "división, aunque la silueta sea baja.")
-    lectura(
-        "saturacion",
-        "saturación en la hora pico de cada tramo de la red con peaje en "
-        "la fuente, en todos sus meses observados "
-        f"({c['FilasTramoMes']} filas); la línea punteada es la "
-        "capacidad.",
-        f"la mediana es {c['SaturacionMediana']} y el máximo "
-        f"{c['SaturacionMaxima']}, en {c['TramoDemoraMaxima']}; ningún "
-        "tramo llega a la capacidad.",
-        "con promedios mensuales el volumen queda lejos de la capacidad y "
-        "el término de congestión de la función BPR casi no pesa.")
     lectura(
         "pronostico_red",
         f"los {c['TramosVigentes']} peajes de la red con serie vigente "
@@ -623,9 +567,8 @@ def lecturas(d, c):
     lectura(
         "t_regresion",
         "una fila por método; MAE val. es el error absoluto medio en la "
-        "validación, las demás columnas son de la prueba; EPM es el error "
-        "porcentual mediano.",
-        "los cuatro modelos superan a las dos referencias en MAE en la "
+        "validación y las demás columnas son de la prueba.",
+        "los dos modelos superan a las dos referencias en MAE en la "
         f"prueba; el {c['MejorRegresor'].lower()} es el mejor en "
         f"validación y en prueba, con $R^2 = {c['RdosMejor']}$.",
         "el $R^2$ es alto incluso en las referencias porque el tránsito "
