@@ -61,196 +61,196 @@
    "capacidad_veh_h": 8800,
    "meses": {
     "2025-06": {
-     "transito_usado": 22663.0,
+     "transito_usado": 23300.2,
      "transito_observado": 24160.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2575,
-     "tiempo_min": 49.457
-    },
-    "2025-07": {
-     "transito_usado": 23917.6,
-     "transito_observado": 21669.5,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.2718,
-     "tiempo_min": 49.465
-    },
-    "2025-08": {
-     "transito_usado": 21692.4,
-     "transito_observado": 21485.5,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.2465,
-     "tiempo_min": 49.452
-    },
-    "2025-09": {
-     "transito_usado": 20979.5,
-     "transito_observado": 21899.0,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.2384,
-     "tiempo_min": 49.448
-    },
-    "2025-10": {
-     "transito_usado": 22817.4,
-     "transito_observado": 23713.6,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.2593,
-     "tiempo_min": 49.458
-    },
-    "2025-11": {
-     "transito_usado": 23265.8,
-     "transito_observado": 24003.1,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.2644,
+     "saturacion": 0.2648,
      "tiempo_min": 49.461
     },
-    "2025-12": {
-     "transito_usado": 27359.3,
-     "transito_observado": 30477.7,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.3109,
-     "tiempo_min": 49.494
-    },
-    "2026-01": {
-     "transito_usado": 28618.8,
-     "transito_observado": 26801.9,
-     "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.3252,
-     "tiempo_min": 49.507
-    },
-    "2026-02": {
-     "transito_usado": 22302.0,
-     "transito_observado": 21160.1,
+    "2025-07": {
+     "transito_usado": 22296.2,
+     "transito_observado": 21669.5,
      "origen_dato": "prueba",
      "clase": "alto",
      "saturacion": 0.2534,
      "tiempo_min": 49.455
     },
+    "2025-08": {
+     "transito_usado": 22776.4,
+     "transito_observado": 21485.5,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.2588,
+     "tiempo_min": 49.458
+    },
+    "2025-09": {
+     "transito_usado": 20665.6,
+     "transito_observado": 21899.0,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.2348,
+     "tiempo_min": 49.447
+    },
+    "2025-10": {
+     "transito_usado": 23702.4,
+     "transito_observado": 23713.6,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.2693,
+     "tiempo_min": 49.463
+    },
+    "2025-11": {
+     "transito_usado": 23052.1,
+     "transito_observado": 24003.1,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.262,
+     "tiempo_min": 49.459
+    },
+    "2025-12": {
+     "transito_usado": 27769.8,
+     "transito_observado": 30477.7,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.3156,
+     "tiempo_min": 49.498
+    },
+    "2026-01": {
+     "transito_usado": 26098.8,
+     "transito_observado": 26801.9,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.2966,
+     "tiempo_min": 49.482
+    },
+    "2026-02": {
+     "transito_usado": 21906.1,
+     "transito_observado": 21160.1,
+     "origen_dato": "prueba",
+     "clase": "alto",
+     "saturacion": 0.2489,
+     "tiempo_min": 49.453
+    },
     "2026-03": {
-     "transito_usado": 21580.4,
+     "transito_usado": 22682.4,
      "transito_observado": 22472.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2452,
-     "tiempo_min": 49.451
+     "saturacion": 0.2578,
+     "tiempo_min": 49.457
     },
     "2026-04": {
-     "transito_usado": 21344.5,
+     "transito_usado": 23433.6,
      "transito_observado": 22983.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2426,
-     "tiempo_min": 49.45
+     "saturacion": 0.2663,
+     "tiempo_min": 49.462
     },
     "2026-05": {
-     "transito_usado": 21026.5,
+     "transito_usado": 21897.3,
      "transito_observado": 22538.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2389,
-     "tiempo_min": 49.449
+     "saturacion": 0.2488,
+     "tiempo_min": 49.453
     },
     "2026-06": {
-     "transito_usado": 24424.4,
+     "transito_usado": 21974.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2775,
-     "tiempo_min": 49.468
+     "saturacion": 0.2497,
+     "tiempo_min": 49.453
     },
     "2026-07": {
-     "transito_usado": 23947.9,
+     "transito_usado": 22440.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2721,
-     "tiempo_min": 49.465
-    },
-    "2026-08": {
-     "transito_usado": 23488.5,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2669,
-     "tiempo_min": 49.462
-    },
-    "2026-09": {
-     "transito_usado": 22878.0,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.26,
-     "tiempo_min": 49.458
-    },
-    "2026-10": {
-     "transito_usado": 24117.5,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2741,
-     "tiempo_min": 49.466
-    },
-    "2026-11": {
-     "transito_usado": 24010.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2728,
-     "tiempo_min": 49.466
-    },
-    "2026-12": {
-     "transito_usado": 27838.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.3163,
-     "tiempo_min": 49.499
-    },
-    "2027-01": {
-     "transito_usado": 26996.4,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.3068,
-     "tiempo_min": 49.49
-    },
-    "2027-02": {
-     "transito_usado": 22294.1,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2533,
-     "tiempo_min": 49.455
-    },
-    "2027-03": {
-     "transito_usado": 22432.1,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2549,
+     "saturacion": 0.255,
      "tiempo_min": 49.456
     },
-    "2027-04": {
-     "transito_usado": 21509.3,
+    "2026-08": {
+     "transito_usado": 22424.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2444,
-     "tiempo_min": 49.451
+     "saturacion": 0.2548,
+     "tiempo_min": 49.456
+    },
+    "2026-09": {
+     "transito_usado": 21692.0,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2465,
+     "tiempo_min": 49.452
+    },
+    "2026-10": {
+     "transito_usado": 23450.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2665,
+     "tiempo_min": 49.462
+    },
+    "2026-11": {
+     "transito_usado": 23373.9,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2656,
+     "tiempo_min": 49.461
+    },
+    "2026-12": {
+     "transito_usado": 28981.4,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.3293,
+     "tiempo_min": 49.512
+    },
+    "2027-01": {
+     "transito_usado": 26642.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.3028,
+     "tiempo_min": 49.487
+    },
+    "2027-02": {
+     "transito_usado": 21124.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2401,
+     "tiempo_min": 49.449
+    },
+    "2027-03": {
+     "transito_usado": 22697.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2579,
+     "tiempo_min": 49.457
+    },
+    "2027-04": {
+     "transito_usado": 23295.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2647,
+     "tiempo_min": 49.461
     },
     "2027-05": {
-     "transito_usado": 20509.1,
+     "transito_usado": 22788.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2331,
-     "tiempo_min": 49.446
+     "saturacion": 0.259,
+     "tiempo_min": 49.458
     }
    },
    "ultimo_mes": "2026-05",
@@ -280,196 +280,196 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 14522.5,
+     "transito_usado": 14798.3,
      "transito_observado": 15820.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4538,
-     "tiempo_min": 68.787
+     "saturacion": 0.4624,
+     "tiempo_min": 68.821
     },
     "2025-07": {
-     "transito_usado": 15758.2,
+     "transito_usado": 14944.3,
      "transito_observado": 14443.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4924,
-     "tiempo_min": 68.955
+     "saturacion": 0.467,
+     "tiempo_min": 68.839
     },
     "2025-08": {
-     "transito_usado": 14433.6,
+     "transito_usado": 15294.1,
      "transito_observado": 13395.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4511,
-     "tiempo_min": 68.776
+     "saturacion": 0.4779,
+     "tiempo_min": 68.887
     },
     "2025-09": {
-     "transito_usado": 13293.5,
+     "transito_usado": 14057.1,
      "transito_observado": 13414.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4154,
-     "tiempo_min": 68.657
+     "saturacion": 0.4393,
+     "tiempo_min": 68.733
     },
     "2025-10": {
-     "transito_usado": 14278.5,
+     "transito_usado": 14567.0,
      "transito_observado": 15143.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4462,
-     "tiempo_min": 68.758
+     "saturacion": 0.4552,
+     "tiempo_min": 68.792
     },
     "2025-11": {
-     "transito_usado": 14902.3,
+     "transito_usado": 15029.4,
      "transito_observado": 15274.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4657,
-     "tiempo_min": 68.834
+     "saturacion": 0.4697,
+     "tiempo_min": 68.851
     },
     "2025-12": {
-     "transito_usado": 17619.3,
+     "transito_usado": 19189.6,
      "transito_observado": 21453.1,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.5506,
-     "tiempo_min": 69.294
+     "saturacion": 0.5997,
+     "tiempo_min": 69.678
     },
     "2026-01": {
-     "transito_usado": 19773.3,
+     "transito_usado": 18376.1,
      "transito_observado": 18075.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.6179,
-     "tiempo_min": 69.846
+     "saturacion": 0.5743,
+     "tiempo_min": 69.467
     },
     "2026-02": {
-     "transito_usado": 14899.8,
+     "transito_usado": 14327.7,
      "transito_observado": 13176.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4656,
-     "tiempo_min": 68.834
+     "saturacion": 0.4477,
+     "tiempo_min": 68.764
     },
     "2026-03": {
-     "transito_usado": 13763.8,
+     "transito_usado": 13990.5,
      "transito_observado": 14191.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4301,
-     "tiempo_min": 68.703
+     "saturacion": 0.4372,
+     "tiempo_min": 68.726
     },
     "2026-04": {
-     "transito_usado": 13685.8,
+     "transito_usado": 14817.5,
      "transito_observado": 14615.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4277,
-     "tiempo_min": 68.695
+     "saturacion": 0.463,
+     "tiempo_min": 68.823
     },
     "2026-05": {
-     "transito_usado": 13377.7,
+     "transito_usado": 13641.8,
      "transito_observado": 14212.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.4181,
-     "tiempo_min": 68.665
+     "saturacion": 0.4263,
+     "tiempo_min": 68.69
     },
     "2026-06": {
-     "transito_usado": 15573.0,
+     "transito_usado": 16085.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4867,
-     "tiempo_min": 68.927
+     "saturacion": 0.5027,
+     "tiempo_min": 69.006
     },
     "2026-07": {
-     "transito_usado": 15412.3,
+     "transito_usado": 15021.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4816,
-     "tiempo_min": 68.903
+     "saturacion": 0.4694,
+     "tiempo_min": 68.849
     },
     "2026-08": {
-     "transito_usado": 15043.8,
+     "transito_usado": 14668.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4701,
-     "tiempo_min": 68.852
-    },
-    "2026-09": {
-     "transito_usado": 14625.5,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.457,
-     "tiempo_min": 68.799
-    },
-    "2026-10": {
-     "transito_usado": 15520.1,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.485,
-     "tiempo_min": 68.919
-    },
-    "2026-11": {
-     "transito_usado": 15480.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.4838,
-     "tiempo_min": 68.913
-    },
-    "2026-12": {
-     "transito_usado": 18265.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.5708,
-     "tiempo_min": 69.44
-    },
-    "2027-01": {
-     "transito_usado": 17757.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.5549,
-     "tiempo_min": 69.324
-    },
-    "2027-02": {
-     "transito_usado": 14550.0,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.4547,
-     "tiempo_min": 68.79
-    },
-    "2027-03": {
-     "transito_usado": 14666.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.4583,
+     "saturacion": 0.4584,
      "tiempo_min": 68.804
     },
-    "2027-04": {
-     "transito_usado": 14085.1,
+    "2026-09": {
+     "transito_usado": 14381.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4402,
-     "tiempo_min": 68.736
+     "saturacion": 0.4494,
+     "tiempo_min": 68.77
+    },
+    "2026-10": {
+     "transito_usado": 15287.6,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.4777,
+     "tiempo_min": 68.886
+    },
+    "2026-11": {
+     "transito_usado": 15164.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.4739,
+     "tiempo_min": 68.869
+    },
+    "2026-12": {
+     "transito_usado": 20198.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.6312,
+     "tiempo_min": 69.979
+    },
+    "2027-01": {
+     "transito_usado": 17747.1,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.5546,
+     "tiempo_min": 69.322
+    },
+    "2027-02": {
+     "transito_usado": 13563.3,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.4239,
+     "tiempo_min": 68.683
+    },
+    "2027-03": {
+     "transito_usado": 14468.9,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.4522,
+     "tiempo_min": 68.78
+    },
+    "2027-04": {
+     "transito_usado": 15390.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.481,
+     "tiempo_min": 68.9
     },
     "2027-05": {
-     "transito_usado": 13414.0,
+     "transito_usado": 14809.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4192,
-     "tiempo_min": 68.668
+     "saturacion": 0.4628,
+     "tiempo_min": 68.822
     }
    },
    "ultimo_mes": "2026-05",
@@ -486,196 +486,196 @@
    "capacidad_veh_h": 8800,
    "meses": {
     "2025-06": {
-     "transito_usado": 15995.3,
+     "transito_usado": 15803.2,
      "transito_observado": 16388.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1818,
+     "saturacion": 0.1796,
      "tiempo_min": 57.35
     },
     "2025-07": {
-     "transito_usado": 16425.5,
+     "transito_usado": 16012.0,
      "transito_observado": 15891.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1867,
-     "tiempo_min": 57.351
+     "saturacion": 0.182,
+     "tiempo_min": 57.35
     },
     "2025-08": {
-     "transito_usado": 15747.4,
+     "transito_usado": 16054.7,
      "transito_observado": 14770.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1789,
-     "tiempo_min": 57.349
+     "saturacion": 0.1824,
+     "tiempo_min": 57.35
     },
     "2025-09": {
-     "transito_usado": 14586.5,
+     "transito_usado": 14171.8,
      "transito_observado": 15364.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1658,
-     "tiempo_min": 57.347
+     "saturacion": 0.161,
+     "tiempo_min": 57.346
     },
     "2025-10": {
-     "transito_usado": 15952.8,
+     "transito_usado": 15416.3,
      "transito_observado": 16438.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1813,
-     "tiempo_min": 57.35
+     "saturacion": 0.1752,
+     "tiempo_min": 57.349
     },
     "2025-11": {
-     "transito_usado": 16250.4,
+     "transito_usado": 15922.2,
      "transito_observado": 16296.7,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1847,
-     "tiempo_min": 57.351
+     "saturacion": 0.1809,
+     "tiempo_min": 57.35
     },
     "2025-12": {
-     "transito_usado": 18779.1,
+     "transito_usado": 19098.9,
      "transito_observado": 20196.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2134,
-     "tiempo_min": 57.358
+     "saturacion": 0.217,
+     "tiempo_min": 57.36
     },
     "2026-01": {
-     "transito_usado": 19206.9,
+     "transito_usado": 18235.6,
      "transito_observado": 17783.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2183,
-     "tiempo_min": 57.36
+     "saturacion": 0.2072,
+     "tiempo_min": 57.356
     },
     "2026-02": {
-     "transito_usado": 15039.8,
+     "transito_usado": 15285.3,
      "transito_observado": 15340.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1709,
+     "saturacion": 0.1737,
      "tiempo_min": 57.348
     },
     "2026-03": {
-     "transito_usado": 15378.6,
+     "transito_usado": 16133.7,
      "transito_observado": 15841.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1748,
-     "tiempo_min": 57.349
+     "saturacion": 0.1833,
+     "tiempo_min": 57.35
     },
     "2026-04": {
-     "transito_usado": 14942.7,
+     "transito_usado": 15877.1,
      "transito_observado": 15608.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1698,
-     "tiempo_min": 57.348
+     "saturacion": 0.1804,
+     "tiempo_min": 57.35
     },
     "2026-05": {
-     "transito_usado": 14551.0,
+     "transito_usado": 15139.8,
      "transito_observado": 15704.1,
      "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.1654,
-     "tiempo_min": 57.347
-    },
-    "2026-06": {
-     "transito_usado": 16988.9,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.1931,
-     "tiempo_min": 57.353
-    },
-    "2026-07": {
-     "transito_usado": 16829.3,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.1912,
-     "tiempo_min": 57.352
-    },
-    "2026-08": {
-     "transito_usado": 16452.4,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.187,
-     "tiempo_min": 57.351
-    },
-    "2026-09": {
-     "transito_usado": 16085.8,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.1828,
-     "tiempo_min": 57.35
-    },
-    "2026-10": {
-     "transito_usado": 16972.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.1929,
-     "tiempo_min": 57.352
-    },
-    "2026-11": {
-     "transito_usado": 16858.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.1916,
-     "tiempo_min": 57.352
-    },
-    "2026-12": {
-     "transito_usado": 19465.1,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2212,
-     "tiempo_min": 57.361
-    },
-    "2027-01": {
-     "transito_usado": 18841.4,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2141,
-     "tiempo_min": 57.359
-    },
-    "2027-02": {
-     "transito_usado": 15748.7,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.179,
-     "tiempo_min": 57.349
-    },
-    "2027-03": {
-     "transito_usado": 15848.1,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.1801,
-     "tiempo_min": 57.35
-    },
-    "2027-04": {
-     "transito_usado": 15133.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
      "clase": "alto",
      "saturacion": 0.172,
      "tiempo_min": 57.348
     },
-    "2027-05": {
-     "transito_usado": 14485.1,
+    "2026-06": {
+     "transito_usado": 16375.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.1646,
-     "tiempo_min": 57.347
+     "saturacion": 0.1861,
+     "tiempo_min": 57.351
+    },
+    "2026-07": {
+     "transito_usado": 16151.0,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1835,
+     "tiempo_min": 57.35
+    },
+    "2026-08": {
+     "transito_usado": 15966.0,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1814,
+     "tiempo_min": 57.35
+    },
+    "2026-09": {
+     "transito_usado": 15414.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1752,
+     "tiempo_min": 57.349
+    },
+    "2026-10": {
+     "transito_usado": 16406.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1864,
+     "tiempo_min": 57.351
+    },
+    "2026-11": {
+     "transito_usado": 16241.1,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1846,
+     "tiempo_min": 57.351
+    },
+    "2026-12": {
+     "transito_usado": 19709.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.224,
+     "tiempo_min": 57.362
+    },
+    "2027-01": {
+     "transito_usado": 17971.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2042,
+     "tiempo_min": 57.356
+    },
+    "2027-02": {
+     "transito_usado": 15098.9,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1716,
+     "tiempo_min": 57.348
+    },
+    "2027-03": {
+     "transito_usado": 15763.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1791,
+     "tiempo_min": 57.349
+    },
+    "2027-04": {
+     "transito_usado": 15581.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1771,
+     "tiempo_min": 57.349
+    },
+    "2027-05": {
+     "transito_usado": 15682.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.1782,
+     "tiempo_min": 57.349
     }
    },
    "ultimo_mes": "2026-05",
@@ -731,196 +731,196 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 5216.8,
+     "transito_usado": 4838.6,
      "transito_observado": 4594.3,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.163,
-     "tiempo_min": 44.621
+     "saturacion": 0.1512,
+     "tiempo_min": 44.619
     },
     "2025-07": {
-     "transito_usado": 4590.6,
+     "transito_usado": 4397.2,
      "transito_observado": 3989.1,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1435,
-     "tiempo_min": 44.619
+     "saturacion": 0.1374,
+     "tiempo_min": 44.618
     },
     "2025-08": {
-     "transito_usado": 4274.1,
+     "transito_usado": 4455.8,
      "transito_observado": 5171.4,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1336,
-     "tiempo_min": 44.618
+     "saturacion": 0.1392,
+     "tiempo_min": 44.619
     },
     "2025-09": {
-     "transito_usado": 4867.9,
+     "transito_usado": 4506.8,
      "transito_observado": 5216.1,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1521,
-     "tiempo_min": 44.62
+     "saturacion": 0.1408,
+     "tiempo_min": 44.619
     },
     "2025-10": {
-     "transito_usado": 5224.5,
+     "transito_usado": 4864.5,
      "transito_observado": 4764.4,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1633,
-     "tiempo_min": 44.621
+     "saturacion": 0.152,
+     "tiempo_min": 44.62
     },
     "2025-11": {
-     "transito_usado": 4970.4,
+     "transito_usado": 5024.0,
      "transito_observado": 5295.4,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1553,
+     "saturacion": 0.157,
      "tiempo_min": 44.62
     },
     "2025-12": {
-     "transito_usado": 5913.6,
+     "transito_usado": 4933.7,
      "transito_observado": 5156.4,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1848,
-     "tiempo_min": 44.624
+     "saturacion": 0.1542,
+     "tiempo_min": 44.62
     },
     "2026-01": {
-     "transito_usado": 5012.9,
+     "transito_usado": 4709.7,
      "transito_observado": 4132.8,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1567,
-     "tiempo_min": 44.62
+     "saturacion": 0.1472,
+     "tiempo_min": 44.619
     },
     "2026-02": {
-     "transito_usado": 3881.8,
+     "transito_usado": 4478.4,
      "transito_observado": 5070.4,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1213,
-     "tiempo_min": 44.617
+     "saturacion": 0.1399,
+     "tiempo_min": 44.619
     },
     "2026-03": {
-     "transito_usado": 4900.0,
+     "transito_usado": 4827.2,
      "transito_observado": 5252.3,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1531,
-     "tiempo_min": 44.62
+     "saturacion": 0.1509,
+     "tiempo_min": 44.619
     },
     "2026-04": {
-     "transito_usado": 4736.3,
+     "transito_usado": 4915.2,
      "transito_observado": 5110.8,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.148,
-     "tiempo_min": 44.619
+     "saturacion": 0.1536,
+     "tiempo_min": 44.62
     },
     "2026-05": {
-     "transito_usado": 4858.0,
+     "transito_usado": 4949.1,
      "transito_observado": 5606.9,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1518,
+     "saturacion": 0.1547,
      "tiempo_min": 44.62
     },
     "2026-06": {
-     "transito_usado": 5840.0,
+     "transito_usado": 5271.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1825,
-     "tiempo_min": 44.623
+     "saturacion": 0.1647,
+     "tiempo_min": 44.621
     },
     "2026-07": {
-     "transito_usado": 5596.1,
+     "transito_usado": 4803.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1749,
-     "tiempo_min": 44.622
+     "saturacion": 0.1501,
+     "tiempo_min": 44.619
     },
     "2026-08": {
-     "transito_usado": 5694.8,
+     "transito_usado": 5097.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.178,
-     "tiempo_min": 44.623
+     "saturacion": 0.1593,
+     "tiempo_min": 44.62
     },
     "2026-09": {
-     "transito_usado": 5593.0,
+     "transito_usado": 4990.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1748,
-     "tiempo_min": 44.622
+     "saturacion": 0.156,
+     "tiempo_min": 44.62
     },
     "2026-10": {
-     "transito_usado": 5775.3,
+     "transito_usado": 4793.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1805,
-     "tiempo_min": 44.623
+     "saturacion": 0.1498,
+     "tiempo_min": 44.619
     },
     "2026-11": {
-     "transito_usado": 5814.1,
+     "transito_usado": 5147.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1817,
-     "tiempo_min": 44.623
+     "saturacion": 0.1609,
+     "tiempo_min": 44.62
     },
     "2026-12": {
-     "transito_usado": 6490.6,
+     "transito_usado": 5192.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.2028,
-     "tiempo_min": 44.627
+     "saturacion": 0.1623,
+     "tiempo_min": 44.621
     },
     "2027-01": {
-     "transito_usado": 6092.6,
+     "transito_usado": 4706.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1904,
-     "tiempo_min": 44.625
+     "saturacion": 0.1471,
+     "tiempo_min": 44.619
     },
     "2027-02": {
-     "transito_usado": 5283.1,
+     "transito_usado": 5029.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1651,
-     "tiempo_min": 44.621
+     "saturacion": 0.1572,
+     "tiempo_min": 44.62
     },
     "2027-03": {
-     "transito_usado": 5355.6,
+     "transito_usado": 4956.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1674,
-     "tiempo_min": 44.621
+     "saturacion": 0.1549,
+     "tiempo_min": 44.62
     },
     "2027-04": {
-     "transito_usado": 5124.5,
+     "transito_usado": 4908.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1601,
+     "saturacion": 0.1534,
      "tiempo_min": 44.62
     },
     "2027-05": {
-     "transito_usado": 5003.7,
+     "transito_usado": 5300.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1564,
-     "tiempo_min": 44.62
+     "saturacion": 0.1656,
+     "tiempo_min": 44.621
     }
    },
    "ultimo_mes": "2026-05",
@@ -1568,195 +1568,195 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 5321.3,
+     "transito_usado": 4950.7,
      "transito_observado": 4888.3,
-     "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.1663,
-     "tiempo_min": 42.15
-    },
-    "2025-07": {
-     "transito_usado": 4945.8,
-     "transito_observado": 4531.6,
-     "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.1546,
-     "tiempo_min": 42.148
-    },
-    "2025-08": {
-     "transito_usado": 4710.9,
-     "transito_observado": 4830.0,
-     "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.1472,
-     "tiempo_min": 42.148
-    },
-    "2025-09": {
-     "transito_usado": 4742.3,
-     "transito_observado": 4951.3,
-     "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.1482,
-     "tiempo_min": 42.148
-    },
-    "2025-10": {
-     "transito_usado": 5149.8,
-     "transito_observado": 4843.9,
-     "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.1609,
-     "tiempo_min": 42.149
-    },
-    "2025-11": {
-     "transito_usado": 4949.8,
-     "transito_observado": 5038.9,
      "origen_dato": "prueba",
      "clase": "medio",
      "saturacion": 0.1547,
      "tiempo_min": 42.148
     },
+    "2025-07": {
+     "transito_usado": 4641.1,
+     "transito_observado": 4531.6,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.145,
+     "tiempo_min": 42.148
+    },
+    "2025-08": {
+     "transito_usado": 4859.0,
+     "transito_observado": 4830.0,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1518,
+     "tiempo_min": 42.148
+    },
+    "2025-09": {
+     "transito_usado": 4588.7,
+     "transito_observado": 4951.3,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1434,
+     "tiempo_min": 42.147
+    },
+    "2025-10": {
+     "transito_usado": 4877.6,
+     "transito_observado": 4843.9,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1524,
+     "tiempo_min": 42.148
+    },
+    "2025-11": {
+     "transito_usado": 4812.7,
+     "transito_observado": 5038.9,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1504,
+     "tiempo_min": 42.148
+    },
     "2025-12": {
-     "transito_usado": 5734.2,
+     "transito_usado": 4998.1,
      "transito_observado": 4972.6,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1792,
-     "tiempo_min": 42.151
+     "saturacion": 0.1562,
+     "tiempo_min": 42.149
     },
     "2026-01": {
-     "transito_usado": 4987.4,
+     "transito_usado": 4689.5,
      "transito_observado": 4611.2,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1559,
+     "saturacion": 0.1465,
      "tiempo_min": 42.148
     },
     "2026-02": {
-     "transito_usado": 4147.2,
+     "transito_usado": 4689.5,
      "transito_observado": 4945.8,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1296,
-     "tiempo_min": 42.147
+     "saturacion": 0.1465,
+     "tiempo_min": 42.148
     },
     "2026-03": {
-     "transito_usado": 4815.2,
+     "transito_usado": 4629.3,
      "transito_observado": 4989.2,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1447,
+     "tiempo_min": 42.148
+    },
+    "2026-04": {
+     "transito_usado": 4817.2,
+     "transito_observado": 4775.4,
      "origen_dato": "prueba",
      "clase": "medio",
      "saturacion": 0.1505,
      "tiempo_min": 42.148
     },
-    "2026-04": {
-     "transito_usado": 4626.9,
-     "transito_observado": 4775.4,
-     "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.1446,
-     "tiempo_min": 42.148
-    },
     "2026-05": {
-     "transito_usado": 4608.5,
+     "transito_usado": 4787.2,
      "transito_observado": 5107.3,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.144,
-     "tiempo_min": 42.147
+     "saturacion": 0.1496,
+     "tiempo_min": 42.148
     },
     "2026-06": {
-     "transito_usado": 5470.3,
+     "transito_usado": 5034.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1709,
-     "tiempo_min": 42.15
+     "saturacion": 0.1573,
+     "tiempo_min": 42.149
     },
     "2026-07": {
-     "transito_usado": 5371.3,
+     "transito_usado": 4799.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1679,
-     "tiempo_min": 42.15
+     "saturacion": 0.15,
+     "tiempo_min": 42.148
     },
     "2026-08": {
-     "transito_usado": 5373.0,
+     "transito_usado": 5005.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1679,
-     "tiempo_min": 42.15
+     "saturacion": 0.1564,
+     "tiempo_min": 42.149
     },
     "2026-09": {
-     "transito_usado": 5290.2,
+     "transito_usado": 4935.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1653,
-     "tiempo_min": 42.149
+     "saturacion": 0.1542,
+     "tiempo_min": 42.148
     },
     "2026-10": {
-     "transito_usado": 5536.6,
+     "transito_usado": 4863.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.173,
-     "tiempo_min": 42.15
+     "saturacion": 0.152,
+     "tiempo_min": 42.148
     },
     "2026-11": {
-     "transito_usado": 5544.5,
+     "transito_usado": 4897.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1733,
-     "tiempo_min": 42.15
+     "saturacion": 0.153,
+     "tiempo_min": 42.148
     },
     "2026-12": {
-     "transito_usado": 6202.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1938,
-     "tiempo_min": 42.154
-    },
-    "2027-01": {
-     "transito_usado": 5969.0,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1865,
-     "tiempo_min": 42.152
-    },
-    "2027-02": {
-     "transito_usado": 5126.4,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1602,
-     "tiempo_min": 42.149
-    },
-    "2027-03": {
-     "transito_usado": 5175.8,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1617,
-     "tiempo_min": 42.149
-    },
-    "2027-04": {
-     "transito_usado": 4941.0,
+     "transito_usado": 4942.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
      "saturacion": 0.1544,
      "tiempo_min": 42.148
     },
-    "2027-05": {
-     "transito_usado": 4794.3,
+    "2027-01": {
+     "transito_usado": 4648.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1498,
+     "saturacion": 0.1453,
+     "tiempo_min": 42.148
+    },
+    "2027-02": {
+     "transito_usado": 4831.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.151,
+     "tiempo_min": 42.148
+    },
+    "2027-03": {
+     "transito_usado": 4852.0,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1516,
+     "tiempo_min": 42.148
+    },
+    "2027-04": {
+     "transito_usado": 4731.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1479,
+     "tiempo_min": 42.148
+    },
+    "2027-05": {
+     "transito_usado": 4847.2,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1515,
      "tiempo_min": 42.148
     }
    },
@@ -1774,196 +1774,196 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 10226.1,
+     "transito_usado": 10372.0,
      "transito_observado": 10428.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3196,
-     "tiempo_min": 112.64
+     "saturacion": 0.3241,
+     "tiempo_min": 112.65
     },
     "2025-07": {
-     "transito_usado": 10645.3,
+     "transito_usado": 9825.8,
      "transito_observado": 8460.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3327,
-     "tiempo_min": 112.671
+     "saturacion": 0.3071,
+     "tiempo_min": 112.614
     },
     "2025-08": {
-     "transito_usado": 8841.6,
+     "transito_usado": 9259.7,
      "transito_observado": 9842.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2763,
-     "tiempo_min": 112.562
+     "saturacion": 0.2894,
+     "tiempo_min": 112.582
     },
     "2025-09": {
-     "transito_usado": 9487.5,
+     "transito_usado": 9517.9,
      "transito_observado": 5567.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2965,
-     "tiempo_min": 112.594
+     "saturacion": 0.2974,
+     "tiempo_min": 112.596
     },
     "2025-10": {
-     "transito_usado": 6817.6,
+     "transito_usado": 4934.0,
      "transito_observado": 7447.7,
      "origen_dato": "prueba",
-     "clase": "medio",
-     "saturacion": 0.213,
-     "tiempo_min": 112.499
+     "clase": "alto",
+     "saturacion": 0.1542,
+     "tiempo_min": 112.474
     },
     "2025-11": {
-     "transito_usado": 7930.8,
+     "transito_usado": 7976.0,
      "transito_observado": 8522.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2478,
-     "tiempo_min": 112.528
+     "saturacion": 0.2493,
+     "tiempo_min": 112.529
     },
     "2025-12": {
-     "transito_usado": 9546.6,
+     "transito_usado": 10557.4,
      "transito_observado": 11455.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2983,
-     "tiempo_min": 112.598
+     "saturacion": 0.3299,
+     "tiempo_min": 112.664
     },
     "2026-01": {
-     "transito_usado": 10887.8,
+     "transito_usado": 11122.6,
      "transito_observado": 11554.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3402,
-     "tiempo_min": 112.69
+     "saturacion": 0.3476,
+     "tiempo_min": 112.71
     },
     "2026-02": {
-     "transito_usado": 9475.4,
+     "transito_usado": 8743.5,
      "transito_observado": 9048.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2961,
-     "tiempo_min": 112.594
+     "saturacion": 0.2732,
+     "tiempo_min": 112.558
     },
     "2026-03": {
-     "transito_usado": 9215.6,
+     "transito_usado": 9191.7,
      "transito_observado": 9825.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.288,
-     "tiempo_min": 112.58
+     "saturacion": 0.2872,
+     "tiempo_min": 112.579
     },
     "2026-04": {
-     "transito_usado": 9424.1,
+     "transito_usado": 10094.0,
      "transito_observado": 9985.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2945,
-     "tiempo_min": 112.591
+     "saturacion": 0.3154,
+     "tiempo_min": 112.631
     },
     "2026-05": {
-     "transito_usado": 9217.3,
+     "transito_usado": 9420.9,
      "transito_observado": 9348.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.288,
-     "tiempo_min": 112.58
+     "saturacion": 0.2944,
+     "tiempo_min": 112.591
     },
     "2026-06": {
-     "transito_usado": 10321.9,
+     "transito_usado": 10335.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3226,
-     "tiempo_min": 112.647
+     "saturacion": 0.323,
+     "tiempo_min": 112.648
     },
     "2026-07": {
-     "transito_usado": 10072.4,
+     "transito_usado": 9385.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3148,
-     "tiempo_min": 112.63
+     "saturacion": 0.2933,
+     "tiempo_min": 112.589
     },
     "2026-08": {
-     "transito_usado": 10096.9,
+     "transito_usado": 9819.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3155,
-     "tiempo_min": 112.631
+     "saturacion": 0.3069,
+     "tiempo_min": 112.614
     },
     "2026-09": {
-     "transito_usado": 9063.5,
+     "transito_usado": 8963.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2832,
-     "tiempo_min": 112.573
+     "saturacion": 0.2801,
+     "tiempo_min": 112.568
     },
     "2026-10": {
-     "transito_usado": 9546.9,
+     "transito_usado": 9045.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2983,
-     "tiempo_min": 112.598
+     "saturacion": 0.2827,
+     "tiempo_min": 112.572
     },
     "2026-11": {
-     "transito_usado": 9580.3,
+     "transito_usado": 9123.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2994,
-     "tiempo_min": 112.6
+     "saturacion": 0.2851,
+     "tiempo_min": 112.575
     },
     "2026-12": {
-     "transito_usado": 11119.3,
+     "transito_usado": 10740.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3475,
-     "tiempo_min": 112.71
+     "saturacion": 0.3356,
+     "tiempo_min": 112.678
     },
     "2027-01": {
-     "transito_usado": 11006.7,
+     "transito_usado": 10429.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.344,
-     "tiempo_min": 112.7
+     "saturacion": 0.3259,
+     "tiempo_min": 112.654
     },
     "2027-02": {
-     "transito_usado": 9169.9,
+     "transito_usado": 8646.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2866,
-     "tiempo_min": 112.578
+     "saturacion": 0.2702,
+     "tiempo_min": 112.554
     },
     "2027-03": {
-     "transito_usado": 9332.3,
+     "transito_usado": 9127.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2916,
-     "tiempo_min": 112.586
+     "saturacion": 0.2852,
+     "tiempo_min": 112.576
     },
     "2027-04": {
-     "transito_usado": 9028.3,
+     "transito_usado": 9479.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2821,
-     "tiempo_min": 112.571
+     "saturacion": 0.2962,
+     "tiempo_min": 112.594
     },
     "2027-05": {
-     "transito_usado": 8615.7,
+     "transito_usado": 9194.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2692,
-     "tiempo_min": 112.553
+     "saturacion": 0.2873,
+     "tiempo_min": 112.579
     }
    },
    "ultimo_mes": "2026-05",
@@ -1980,148 +1980,148 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 11951.2,
+     "transito_usado": 11445.4,
      "transito_observado": 11380.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3735,
-     "tiempo_min": 87.41
+     "saturacion": 0.3577,
+     "tiempo_min": 87.37
     },
     "2025-07": {
-     "transito_usado": 11620.5,
+     "transito_usado": 11307.8,
      "transito_observado": 10814.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3631,
-     "tiempo_min": 87.383
+     "saturacion": 0.3534,
+     "tiempo_min": 87.36
     },
     "2025-08": {
-     "transito_usado": 10514.1,
+     "transito_usado": 10110.1,
      "transito_observado": 11550.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3286,
-     "tiempo_min": 87.308
+     "saturacion": 0.3159,
+     "tiempo_min": 87.286
     },
     "2026-03": {
-     "transito_usado": 11407.8,
+     "transito_usado": 11769.6,
      "transito_observado": 11916.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3565,
-     "tiempo_min": 87.367
+     "saturacion": 0.3678,
+     "tiempo_min": 87.395
     },
     "2026-04": {
-     "transito_usado": 11190.2,
+     "transito_usado": 11913.3,
      "transito_observado": 11841.3,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3497,
-     "tiempo_min": 87.352
+     "saturacion": 0.3723,
+     "tiempo_min": 87.407
     },
     "2026-05": {
-     "transito_usado": 11040.1,
+     "transito_usado": 11514.9,
      "transito_observado": 11330.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.345,
-     "tiempo_min": 87.341
+     "saturacion": 0.3598,
+     "tiempo_min": 87.375
     },
     "2026-06": {
-     "transito_usado": 12292.2,
+     "transito_usado": 11639.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3841,
-     "tiempo_min": 87.441
+     "saturacion": 0.3637,
+     "tiempo_min": 87.385
     },
     "2026-07": {
-     "transito_usado": 12173.7,
+     "transito_usado": 11322.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3804,
-     "tiempo_min": 87.43
+     "saturacion": 0.3538,
+     "tiempo_min": 87.361
     },
     "2026-08": {
-     "transito_usado": 12107.9,
+     "transito_usado": 11637.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3784,
-     "tiempo_min": 87.424
+     "saturacion": 0.3637,
+     "tiempo_min": 87.385
     },
     "2026-09": {
-     "transito_usado": 11719.5,
+     "transito_usado": 11264.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3662,
-     "tiempo_min": 87.391
+     "saturacion": 0.352,
+     "tiempo_min": 87.357
     },
     "2026-10": {
-     "transito_usado": 12314.6,
+     "transito_usado": 11645.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3848,
-     "tiempo_min": 87.443
+     "saturacion": 0.3639,
+     "tiempo_min": 87.385
     },
     "2026-11": {
-     "transito_usado": 12308.1,
+     "transito_usado": 11363.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3846,
-     "tiempo_min": 87.442
+     "saturacion": 0.3551,
+     "tiempo_min": 87.364
     },
     "2026-12": {
-     "transito_usado": 14109.1,
+     "transito_usado": 13006.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4409,
-     "tiempo_min": 87.65
+     "saturacion": 0.4065,
+     "tiempo_min": 87.513
     },
     "2027-01": {
-     "transito_usado": 13724.6,
+     "transito_usado": 12637.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.4289,
-     "tiempo_min": 87.598
+     "saturacion": 0.3949,
+     "tiempo_min": 87.474
     },
     "2027-02": {
-     "transito_usado": 11553.5,
+     "transito_usado": 11422.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.361,
-     "tiempo_min": 87.378
+     "saturacion": 0.357,
+     "tiempo_min": 87.368
     },
     "2027-03": {
-     "transito_usado": 11676.5,
+     "transito_usado": 11978.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3649,
-     "tiempo_min": 87.388
+     "saturacion": 0.3743,
+     "tiempo_min": 87.413
     },
     "2027-04": {
-     "transito_usado": 11206.3,
+     "transito_usado": 11913.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3502,
-     "tiempo_min": 87.353
+     "saturacion": 0.3723,
+     "tiempo_min": 87.407
     },
     "2027-05": {
-     "transito_usado": 10687.4,
+     "transito_usado": 11591.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.334,
-     "tiempo_min": 87.319
+     "saturacion": 0.3622,
+     "tiempo_min": 87.381
     }
    },
    "ultimo_mes": "2026-05",
@@ -2357,195 +2357,195 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 2048.2,
+     "transito_usado": 1896.1,
      "transito_observado": 1927.1,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.064,
-     "tiempo_min": 130.26
-    },
-    "2025-07": {
-     "transito_usado": 1994.1,
-     "transito_observado": 1898.7,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0623,
-     "tiempo_min": 130.26
-    },
-    "2025-08": {
-     "transito_usado": 1946.0,
-     "transito_observado": 1912.0,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0608,
-     "tiempo_min": 130.26
-    },
-    "2025-09": {
-     "transito_usado": 1898.2,
-     "transito_observado": 1801.3,
      "origen_dato": "prueba",
      "clase": "bajo",
      "saturacion": 0.0593,
      "tiempo_min": 130.26
     },
+    "2025-07": {
+     "transito_usado": 1958.3,
+     "transito_observado": 1898.7,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0612,
+     "tiempo_min": 130.26
+    },
+    "2025-08": {
+     "transito_usado": 1953.4,
+     "transito_observado": 1912.0,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.061,
+     "tiempo_min": 130.26
+    },
+    "2025-09": {
+     "transito_usado": 1891.8,
+     "transito_observado": 1801.3,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0591,
+     "tiempo_min": 130.26
+    },
     "2025-10": {
-     "transito_usado": 1954.4,
+     "transito_usado": 1933.2,
      "transito_observado": 1885.8,
      "origen_dato": "prueba",
      "clase": "bajo",
-     "saturacion": 0.0611,
+     "saturacion": 0.0604,
      "tiempo_min": 130.26
     },
     "2025-11": {
-     "transito_usado": 1938.6,
+     "transito_usado": 1915.7,
      "transito_observado": 1854.9,
      "origen_dato": "prueba",
      "clase": "bajo",
-     "saturacion": 0.0606,
+     "saturacion": 0.0599,
      "tiempo_min": 130.26
     },
     "2025-12": {
-     "transito_usado": 2162.4,
+     "transito_usado": 2081.6,
      "transito_observado": 2104.9,
      "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0676,
-     "tiempo_min": 130.26
-    },
-    "2026-01": {
-     "transito_usado": 2108.3,
-     "transito_observado": 2221.8,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0659,
-     "tiempo_min": 130.26
-    },
-    "2026-02": {
-     "transito_usado": 1911.4,
-     "transito_observado": 2029.5,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0597,
-     "tiempo_min": 130.26
-    },
-    "2026-03": {
-     "transito_usado": 2004.2,
-     "transito_observado": 1990.7,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0626,
-     "tiempo_min": 130.26
-    },
-    "2026-04": {
-     "transito_usado": 1906.3,
-     "transito_observado": 1885.4,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0596,
-     "tiempo_min": 130.26
-    },
-    "2026-05": {
-     "transito_usado": 1832.3,
-     "transito_observado": 1727.7,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0573,
-     "tiempo_min": 130.26
-    },
-    "2026-06": {
-     "transito_usado": 1954.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "bajo",
-     "saturacion": 0.0611,
-     "tiempo_min": 130.26
-    },
-    "2026-07": {
-     "transito_usado": 1989.3,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "bajo",
-     "saturacion": 0.0622,
-     "tiempo_min": 130.26
-    },
-    "2026-08": {
-     "transito_usado": 1991.7,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "bajo",
-     "saturacion": 0.0622,
-     "tiempo_min": 130.26
-    },
-    "2026-09": {
-     "transito_usado": 1956.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "bajo",
-     "saturacion": 0.0611,
-     "tiempo_min": 130.26
-    },
-    "2026-10": {
-     "transito_usado": 2080.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "bajo",
-     "saturacion": 0.065,
-     "tiempo_min": 130.26
-    },
-    "2026-11": {
-     "transito_usado": 2083.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
      "clase": "bajo",
      "saturacion": 0.0651,
      "tiempo_min": 130.26
     },
-    "2026-12": {
-     "transito_usado": 2388.7,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
+    "2026-01": {
+     "transito_usado": 2039.0,
+     "transito_observado": 2221.8,
+     "origen_dato": "prueba",
      "clase": "bajo",
-     "saturacion": 0.0746,
-     "tiempo_min": 130.261
+     "saturacion": 0.0637,
+     "tiempo_min": 130.26
     },
-    "2027-01": {
-     "transito_usado": 2378.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
+    "2026-02": {
+     "transito_usado": 1934.4,
+     "transito_observado": 2029.5,
+     "origen_dato": "prueba",
      "clase": "bajo",
-     "saturacion": 0.0743,
-     "tiempo_min": 130.261
+     "saturacion": 0.0604,
+     "tiempo_min": 130.26
     },
-    "2027-02": {
-     "transito_usado": 2033.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
+    "2026-03": {
+     "transito_usado": 2030.4,
+     "transito_observado": 1990.7,
+     "origen_dato": "prueba",
      "clase": "bajo",
      "saturacion": 0.0635,
      "tiempo_min": 130.26
     },
-    "2027-03": {
-     "transito_usado": 2059.3,
+    "2026-04": {
+     "transito_usado": 2021.4,
+     "transito_observado": 1885.4,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0632,
+     "tiempo_min": 130.26
+    },
+    "2026-05": {
+     "transito_usado": 1885.7,
+     "transito_observado": 1727.7,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0589,
+     "tiempo_min": 130.26
+    },
+    "2026-06": {
+     "transito_usado": 1946.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0644,
+     "saturacion": 0.0608,
+     "tiempo_min": 130.26
+    },
+    "2026-07": {
+     "transito_usado": 1961.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0613,
+     "tiempo_min": 130.26
+    },
+    "2026-08": {
+     "transito_usado": 1960.6,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0613,
+     "tiempo_min": 130.26
+    },
+    "2026-09": {
+     "transito_usado": 1939.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0606,
+     "tiempo_min": 130.26
+    },
+    "2026-10": {
+     "transito_usado": 1967.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0615,
+     "tiempo_min": 130.26
+    },
+    "2026-11": {
+     "transito_usado": 1981.0,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0619,
+     "tiempo_min": 130.26
+    },
+    "2026-12": {
+     "transito_usado": 2125.5,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0664,
+     "tiempo_min": 130.26
+    },
+    "2027-01": {
+     "transito_usado": 2139.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.0669,
+     "tiempo_min": 130.26
+    },
+    "2027-02": {
+     "transito_usado": 1950.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.061,
+     "tiempo_min": 130.26
+    },
+    "2027-03": {
+     "transito_usado": 1983.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "bajo",
+     "saturacion": 0.062,
      "tiempo_min": 130.26
     },
     "2027-04": {
-     "transito_usado": 1975.6,
+     "transito_usado": 1972.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0617,
+     "saturacion": 0.0616,
      "tiempo_min": 130.26
     },
     "2027-05": {
-     "transito_usado": 1877.7,
+     "transito_usado": 1876.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0587,
+     "saturacion": 0.0586,
      "tiempo_min": 130.26
     }
    },
@@ -2563,196 +2563,196 @@
    "capacidad_veh_h": 8800,
    "meses": {
     "2025-06": {
-     "transito_usado": 19418.3,
+     "transito_usado": 19824.7,
      "transito_observado": 20041.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2207,
-     "tiempo_min": 97.235
+     "saturacion": 0.2253,
+     "tiempo_min": 97.238
     },
     "2025-07": {
-     "transito_usado": 19967.4,
+     "transito_usado": 19445.2,
      "transito_observado": 18841.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2269,
-     "tiempo_min": 97.239
+     "saturacion": 0.221,
+     "tiempo_min": 97.235
     },
     "2025-08": {
-     "transito_usado": 18757.8,
+     "transito_usado": 19474.7,
      "transito_observado": 19736.7,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2132,
-     "tiempo_min": 97.23
+     "saturacion": 0.2213,
+     "tiempo_min": 97.235
     },
     "2025-09": {
-     "transito_usado": 18918.1,
+     "transito_usado": 18298.0,
      "transito_observado": 18268.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.215,
-     "tiempo_min": 97.231
+     "saturacion": 0.2079,
+     "tiempo_min": 97.227
     },
     "2025-10": {
-     "transito_usado": 19291.6,
+     "transito_usado": 19463.9,
      "transito_observado": 19558.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2192,
-     "tiempo_min": 97.234
+     "saturacion": 0.2212,
+     "tiempo_min": 97.235
     },
     "2025-11": {
-     "transito_usado": 19502.2,
+     "transito_usado": 19086.2,
      "transito_observado": 19936.1,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2216,
-     "tiempo_min": 97.235
+     "saturacion": 0.2169,
+     "tiempo_min": 97.232
     },
     "2025-12": {
-     "transito_usado": 22531.8,
+     "transito_usado": 21904.3,
      "transito_observado": 22047.7,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.256,
-     "tiempo_min": 97.263
+     "saturacion": 0.2489,
+     "tiempo_min": 97.256
     },
     "2026-01": {
-     "transito_usado": 21495.7,
+     "transito_usado": 19473.6,
      "transito_observado": 21110.1,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2443,
-     "tiempo_min": 97.252
+     "saturacion": 0.2213,
+     "tiempo_min": 97.235
     },
     "2026-02": {
-     "transito_usado": 17756.4,
+     "transito_usado": 18231.6,
      "transito_observado": 17514.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2018,
-     "tiempo_min": 97.224
+     "saturacion": 0.2072,
+     "tiempo_min": 97.227
     },
     "2026-03": {
-     "transito_usado": 17607.6,
+     "transito_usado": 18265.0,
      "transito_observado": 18357.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2001,
-     "tiempo_min": 97.223
+     "saturacion": 0.2076,
+     "tiempo_min": 97.227
     },
     "2026-04": {
-     "transito_usado": 17392.2,
+     "transito_usado": 18559.9,
      "transito_observado": 18499.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1976,
-     "tiempo_min": 97.222
+     "saturacion": 0.2109,
+     "tiempo_min": 97.229
     },
     "2026-05": {
-     "transito_usado": 17151.9,
+     "transito_usado": 18214.1,
      "transito_observado": 18548.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.1949,
-     "tiempo_min": 97.221
+     "saturacion": 0.207,
+     "tiempo_min": 97.227
     },
     "2026-06": {
-     "transito_usado": 20066.3,
+     "transito_usado": 19845.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.228,
-     "tiempo_min": 97.239
-    },
-    "2026-07": {
-     "transito_usado": 19819.8,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2252,
+     "saturacion": 0.2255,
      "tiempo_min": 97.238
     },
-    "2026-08": {
-     "transito_usado": 19718.9,
+    "2026-07": {
+     "transito_usado": 19564.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2241,
-     "tiempo_min": 97.237
+     "saturacion": 0.2223,
+     "tiempo_min": 97.236
+    },
+    "2026-08": {
+     "transito_usado": 20119.2,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2286,
+     "tiempo_min": 97.24
     },
     "2026-09": {
-     "transito_usado": 19073.2,
+     "transito_usado": 19028.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2167,
+     "saturacion": 0.2162,
      "tiempo_min": 97.232
     },
     "2026-10": {
-     "transito_usado": 20079.8,
+     "transito_usado": 19843.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2282,
-     "tiempo_min": 97.24
+     "saturacion": 0.2255,
+     "tiempo_min": 97.238
     },
     "2026-11": {
-     "transito_usado": 20024.8,
+     "transito_usado": 19979.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2276,
+     "saturacion": 0.227,
      "tiempo_min": 97.239
     },
     "2026-12": {
-     "transito_usado": 22720.9,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2582,
-     "tiempo_min": 97.265
-    },
-    "2027-01": {
-     "transito_usado": 22109.3,
+     "transito_usado": 22109.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
      "saturacion": 0.2512,
      "tiempo_min": 97.258
     },
-    "2027-02": {
-     "transito_usado": 18364.4,
+    "2027-01": {
+     "transito_usado": 20469.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2087,
-     "tiempo_min": 97.228
+     "saturacion": 0.2326,
+     "tiempo_min": 97.243
+    },
+    "2027-02": {
+     "transito_usado": 18519.4,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2104,
+     "tiempo_min": 97.229
     },
     "2027-03": {
-     "transito_usado": 18441.3,
+     "transito_usado": 18952.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2096,
-     "tiempo_min": 97.228
+     "saturacion": 0.2154,
+     "tiempo_min": 97.231
     },
     "2027-04": {
-     "transito_usado": 17638.7,
+     "transito_usado": 18819.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2004,
-     "tiempo_min": 97.224
+     "saturacion": 0.2139,
+     "tiempo_min": 97.23
     },
     "2027-05": {
-     "transito_usado": 16865.9,
+     "transito_usado": 19017.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.1917,
-     "tiempo_min": 97.22
+     "saturacion": 0.2161,
+     "tiempo_min": 97.232
     }
    },
    "ultimo_mes": "2026-05",
@@ -2782,195 +2782,195 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 4281.4,
+     "transito_usado": 4269.2,
      "transito_observado": 4341.9,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1338,
+     "saturacion": 0.1334,
      "tiempo_min": 22.741
     },
     "2025-07": {
-     "transito_usado": 4432.1,
+     "transito_usado": 4216.7,
      "transito_observado": 4250.3,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1385,
+     "saturacion": 0.1318,
      "tiempo_min": 22.741
     },
     "2025-08": {
-     "transito_usado": 4230.3,
+     "transito_usado": 4041.8,
      "transito_observado": 4301.5,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1322,
+     "saturacion": 0.1263,
      "tiempo_min": 22.741
     },
     "2025-09": {
-     "transito_usado": 4180.6,
+     "transito_usado": 3969.0,
      "transito_observado": 4043.0,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1306,
+     "saturacion": 0.124,
      "tiempo_min": 22.741
     },
     "2025-10": {
-     "transito_usado": 4349.6,
+     "transito_usado": 4326.7,
      "transito_observado": 4479.9,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1359,
+     "saturacion": 0.1352,
      "tiempo_min": 22.741
     },
     "2025-11": {
-     "transito_usado": 4459.9,
+     "transito_usado": 4410.9,
      "transito_observado": 4271.4,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1394,
+     "saturacion": 0.1378,
      "tiempo_min": 22.741
     },
     "2025-12": {
-     "transito_usado": 4931.0,
+     "transito_usado": 4865.6,
      "transito_observado": 4771.0,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1541,
+     "saturacion": 0.152,
      "tiempo_min": 22.742
     },
     "2026-01": {
-     "transito_usado": 4849.7,
+     "transito_usado": 5202.9,
      "transito_observado": 5348.6,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1516,
+     "saturacion": 0.1626,
      "tiempo_min": 22.742
     },
     "2026-02": {
-     "transito_usado": 4383.9,
+     "transito_usado": 4092.8,
      "transito_observado": 4044.7,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.137,
+     "saturacion": 0.1279,
      "tiempo_min": 22.741
     },
     "2026-03": {
-     "transito_usado": 4081.3,
+     "transito_usado": 3945.6,
      "transito_observado": 4299.2,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1275,
+     "saturacion": 0.1233,
      "tiempo_min": 22.741
     },
     "2026-04": {
-     "transito_usado": 4150.2,
+     "transito_usado": 4155.2,
      "transito_observado": 4333.0,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1297,
+     "saturacion": 0.1299,
      "tiempo_min": 22.741
     },
     "2026-05": {
-     "transito_usado": 4035.2,
+     "transito_usado": 3992.6,
      "transito_observado": 4001.1,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1261,
+     "saturacion": 0.1248,
      "tiempo_min": 22.741
     },
     "2026-06": {
-     "transito_usado": 4452.0,
+     "transito_usado": 4322.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1391,
+     "saturacion": 0.1351,
      "tiempo_min": 22.741
     },
     "2026-07": {
-     "transito_usado": 4492.0,
+     "transito_usado": 4204.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1404,
+     "saturacion": 0.1314,
      "tiempo_min": 22.741
     },
     "2026-08": {
-     "transito_usado": 4473.2,
+     "transito_usado": 4143.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1398,
+     "saturacion": 0.1295,
      "tiempo_min": 22.741
     },
     "2026-09": {
-     "transito_usado": 4364.5,
+     "transito_usado": 3997.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1364,
+     "saturacion": 0.1249,
      "tiempo_min": 22.741
     },
     "2026-10": {
-     "transito_usado": 4656.2,
+     "transito_usado": 4223.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1455,
-     "tiempo_min": 22.742
+     "saturacion": 0.132,
+     "tiempo_min": 22.741
     },
     "2026-11": {
-     "transito_usado": 4634.8,
+     "transito_usado": 4169.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1448,
-     "tiempo_min": 22.742
+     "saturacion": 0.1303,
+     "tiempo_min": 22.741
     },
     "2026-12": {
-     "transito_usado": 5282.8,
+     "transito_usado": 4706.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1651,
-     "tiempo_min": 22.743
+     "saturacion": 0.1471,
+     "tiempo_min": 22.742
     },
     "2027-01": {
-     "transito_usado": 5291.4,
+     "transito_usado": 5209.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1654,
-     "tiempo_min": 22.743
+     "saturacion": 0.1628,
+     "tiempo_min": 22.742
     },
     "2027-02": {
-     "transito_usado": 4394.2,
+     "transito_usado": 4022.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1373,
+     "saturacion": 0.1257,
      "tiempo_min": 22.741
     },
     "2027-03": {
-     "transito_usado": 4447.5,
+     "transito_usado": 3892.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.139,
+     "saturacion": 0.1216,
      "tiempo_min": 22.741
     },
     "2027-04": {
-     "transito_usado": 4288.5,
+     "transito_usado": 4202.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.134,
+     "saturacion": 0.1313,
      "tiempo_min": 22.741
     },
     "2027-05": {
-     "transito_usado": 4072.8,
+     "transito_usado": 3918.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1273,
+     "saturacion": 0.1224,
      "tiempo_min": 22.741
     }
    },
@@ -2988,196 +2988,196 @@
    "capacidad_veh_h": 8800,
    "meses": {
     "2025-06": {
-     "transito_usado": 22062.0,
+     "transito_usado": 20792.2,
      "transito_observado": 28040.1,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2507,
-     "tiempo_min": 70.866
+     "saturacion": 0.2363,
+     "tiempo_min": 70.857
     },
     "2025-07": {
-     "transito_usado": 25688.6,
+     "transito_usado": 23985.3,
      "transito_observado": 25037.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2919,
-     "tiempo_min": 70.901
+     "saturacion": 0.2726,
+     "tiempo_min": 70.883
     },
     "2025-08": {
-     "transito_usado": 23305.7,
+     "transito_usado": 23602.8,
      "transito_observado": 26067.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2648,
-     "tiempo_min": 70.876
+     "saturacion": 0.2682,
+     "tiempo_min": 70.879
     },
     "2025-09": {
-     "transito_usado": 23533.7,
+     "transito_usado": 24461.5,
      "transito_observado": 23406.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2674,
-     "tiempo_min": 70.878
+     "saturacion": 0.278,
+     "tiempo_min": 70.887
     },
     "2025-10": {
-     "transito_usado": 23460.8,
+     "transito_usado": 24436.1,
      "transito_observado": 27569.9,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2666,
-     "tiempo_min": 70.878
+     "saturacion": 0.2777,
+     "tiempo_min": 70.887
     },
     "2025-11": {
-     "transito_usado": 25171.3,
+     "transito_usado": 24676.6,
      "transito_observado": 27063.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.286,
-     "tiempo_min": 70.895
+     "saturacion": 0.2804,
+     "tiempo_min": 70.89
     },
     "2025-12": {
-     "transito_usado": 28632.7,
+     "transito_usado": 25490.9,
      "transito_observado": 31728.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3254,
-     "tiempo_min": 70.943
+     "saturacion": 0.2897,
+     "tiempo_min": 70.899
     },
     "2026-01": {
-     "transito_usado": 28985.4,
+     "transito_usado": 28049.5,
      "transito_observado": 31136.5,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.3294,
-     "tiempo_min": 70.949
+     "saturacion": 0.3187,
+     "tiempo_min": 70.934
     },
     "2026-02": {
-     "transito_usado": 24011.3,
+     "transito_usado": 23113.4,
      "transito_observado": 23134.3,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2729,
-     "tiempo_min": 70.883
+     "saturacion": 0.2627,
+     "tiempo_min": 70.875
     },
     "2026-03": {
-     "transito_usado": 22310.2,
+     "transito_usado": 24537.5,
      "transito_observado": 25433.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2535,
-     "tiempo_min": 70.868
+     "saturacion": 0.2788,
+     "tiempo_min": 70.888
     },
     "2026-04": {
-     "transito_usado": 23905.1,
+     "transito_usado": 25020.8,
      "transito_observado": 25959.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2716,
-     "tiempo_min": 70.882
+     "saturacion": 0.2843,
+     "tiempo_min": 70.893
     },
     "2026-05": {
-     "transito_usado": 23482.1,
+     "transito_usado": 23235.9,
      "transito_observado": 24903.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2668,
-     "tiempo_min": 70.878
+     "saturacion": 0.264,
+     "tiempo_min": 70.876
     },
     "2026-06": {
-     "transito_usado": 27304.7,
+     "transito_usado": 26589.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3103,
-     "tiempo_min": 70.922
+     "saturacion": 0.3022,
+     "tiempo_min": 70.913
     },
     "2026-07": {
-     "transito_usado": 26839.6,
+     "transito_usado": 25743.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.305,
-     "tiempo_min": 70.916
+     "saturacion": 0.2925,
+     "tiempo_min": 70.902
     },
     "2026-08": {
-     "transito_usado": 26536.0,
+     "transito_usado": 25308.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3015,
-     "tiempo_min": 70.912
+     "saturacion": 0.2876,
+     "tiempo_min": 70.897
     },
     "2026-09": {
-     "transito_usado": 25467.5,
+     "transito_usado": 24635.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2894,
-     "tiempo_min": 70.899
+     "saturacion": 0.2799,
+     "tiempo_min": 70.889
     },
     "2026-10": {
-     "transito_usado": 27075.1,
+     "transito_usado": 26123.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3077,
-     "tiempo_min": 70.919
+     "saturacion": 0.2969,
+     "tiempo_min": 70.907
     },
     "2026-11": {
-     "transito_usado": 26897.0,
+     "transito_usado": 25245.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3056,
-     "tiempo_min": 70.917
+     "saturacion": 0.2869,
+     "tiempo_min": 70.896
     },
     "2026-12": {
-     "transito_usado": 30753.5,
+     "transito_usado": 29015.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3495,
-     "tiempo_min": 70.982
+     "saturacion": 0.3297,
+     "tiempo_min": 70.95
     },
     "2027-01": {
-     "transito_usado": 30161.1,
+     "transito_usado": 27205.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.3427,
-     "tiempo_min": 70.971
+     "saturacion": 0.3092,
+     "tiempo_min": 70.921
     },
     "2027-02": {
-     "transito_usado": 24736.1,
+     "transito_usado": 23660.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2689,
+     "tiempo_min": 70.88
+    },
+    "2027-03": {
+     "transito_usado": 24735.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
      "saturacion": 0.2811,
      "tiempo_min": 70.89
     },
-    "2027-03": {
-     "transito_usado": 24941.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2834,
-     "tiempo_min": 70.893
-    },
     "2027-04": {
-     "transito_usado": 23930.4,
+     "transito_usado": 25122.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2719,
-     "tiempo_min": 70.882
+     "saturacion": 0.2855,
+     "tiempo_min": 70.895
     },
     "2027-05": {
-     "transito_usado": 22736.8,
+     "transito_usado": 24874.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2584,
-     "tiempo_min": 70.871
+     "saturacion": 0.2827,
+     "tiempo_min": 70.892
     }
    },
    "ultimo_mes": "2026-05",
@@ -3194,196 +3194,196 @@
    "capacidad_veh_h": 8800,
    "meses": {
     "2025-06": {
-     "transito_usado": 18421.8,
+     "transito_usado": 18812.3,
      "transito_observado": 23140.2,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2093,
-     "tiempo_min": 75.346
+     "saturacion": 0.2138,
+     "tiempo_min": 75.348
     },
     "2025-07": {
-     "transito_usado": 21872.0,
+     "transito_usado": 20569.7,
      "transito_observado": 20338.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2485,
-     "tiempo_min": 75.367
+     "saturacion": 0.2337,
+     "tiempo_min": 75.358
     },
     "2025-08": {
-     "transito_usado": 19474.6,
+     "transito_usado": 18919.4,
      "transito_observado": 21053.8,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2213,
-     "tiempo_min": 75.351
+     "saturacion": 0.215,
+     "tiempo_min": 75.348
     },
     "2025-09": {
-     "transito_usado": 19655.6,
+     "transito_usado": 19422.3,
      "transito_observado": 18852.3,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2234,
-     "tiempo_min": 75.352
+     "saturacion": 0.2207,
+     "tiempo_min": 75.351
     },
     "2025-10": {
-     "transito_usado": 19591.6,
+     "transito_usado": 17333.8,
      "transito_observado": 22796.1,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2226,
-     "tiempo_min": 75.352
+     "saturacion": 0.197,
+     "tiempo_min": 75.341
     },
     "2025-11": {
-     "transito_usado": 21412.7,
+     "transito_usado": 20235.1,
      "transito_observado": 21732.7,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2433,
-     "tiempo_min": 75.364
+     "saturacion": 0.2299,
+     "tiempo_min": 75.356
     },
     "2025-12": {
-     "transito_usado": 23800.5,
+     "transito_usado": 21376.9,
      "transito_observado": 25856.1,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2705,
-     "tiempo_min": 75.384
+     "saturacion": 0.2429,
+     "tiempo_min": 75.363
     },
     "2026-01": {
-     "transito_usado": 24563.6,
+     "transito_usado": 23311.8,
      "transito_observado": 26540.6,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2791,
-     "tiempo_min": 75.393
+     "saturacion": 0.2649,
+     "tiempo_min": 75.38
     },
     "2026-02": {
-     "transito_usado": 20626.3,
+     "transito_usado": 19317.5,
      "transito_observado": 18505.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2344,
-     "tiempo_min": 75.358
+     "saturacion": 0.2195,
+     "tiempo_min": 75.35
     },
     "2026-03": {
-     "transito_usado": 18437.9,
+     "transito_usado": 17651.0,
      "transito_observado": 20420.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2095,
-     "tiempo_min": 75.346
+     "saturacion": 0.2006,
+     "tiempo_min": 75.342
     },
     "2026-04": {
-     "transito_usado": 19431.3,
+     "transito_usado": 19899.0,
      "transito_observado": 20992.7,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2208,
-     "tiempo_min": 75.351
+     "saturacion": 0.2261,
+     "tiempo_min": 75.354
     },
     "2026-05": {
-     "transito_usado": 18911.2,
+     "transito_usado": 19239.3,
      "transito_observado": 19987.0,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2149,
-     "tiempo_min": 75.348
+     "saturacion": 0.2186,
+     "tiempo_min": 75.35
     },
     "2026-06": {
-     "transito_usado": 22081.8,
+     "transito_usado": 22776.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2509,
-     "tiempo_min": 75.369
+     "saturacion": 0.2588,
+     "tiempo_min": 75.375
     },
     "2026-07": {
-     "transito_usado": 21734.8,
+     "transito_usado": 21671.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.247,
+     "saturacion": 0.2463,
      "tiempo_min": 75.366
     },
     "2026-08": {
-     "transito_usado": 21495.3,
+     "transito_usado": 21507.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2443,
+     "saturacion": 0.2444,
      "tiempo_min": 75.364
     },
     "2026-09": {
-     "transito_usado": 20648.2,
+     "transito_usado": 20649.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2346,
+     "saturacion": 0.2347,
      "tiempo_min": 75.358
     },
     "2026-10": {
-     "transito_usado": 22062.0,
+     "transito_usado": 23231.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2507,
-     "tiempo_min": 75.369
+     "saturacion": 0.264,
+     "tiempo_min": 75.379
     },
     "2026-11": {
-     "transito_usado": 21873.4,
+     "transito_usado": 22036.3,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2486,
-     "tiempo_min": 75.367
+     "saturacion": 0.2504,
+     "tiempo_min": 75.368
     },
     "2026-12": {
-     "transito_usado": 25070.7,
+     "transito_usado": 24283.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2849,
-     "tiempo_min": 75.398
+     "saturacion": 0.276,
+     "tiempo_min": 75.39
     },
     "2027-01": {
-     "transito_usado": 24800.9,
+     "transito_usado": 23274.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2818,
-     "tiempo_min": 75.395
+     "saturacion": 0.2645,
+     "tiempo_min": 75.379
     },
     "2027-02": {
-     "transito_usado": 20224.3,
+     "transito_usado": 20208.2,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2298,
-     "tiempo_min": 75.356
+     "saturacion": 0.2296,
+     "tiempo_min": 75.355
     },
     "2027-03": {
-     "transito_usado": 20388.1,
+     "transito_usado": 21030.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2317,
-     "tiempo_min": 75.357
+     "saturacion": 0.239,
+     "tiempo_min": 75.361
     },
     "2027-04": {
-     "transito_usado": 19589.3,
+     "transito_usado": 20901.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2226,
-     "tiempo_min": 75.352
+     "saturacion": 0.2375,
+     "tiempo_min": 75.36
     },
     "2027-05": {
-     "transito_usado": 18591.9,
+     "transito_usado": 19726.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "alto",
-     "saturacion": 0.2113,
-     "tiempo_min": 75.347
+     "saturacion": 0.2242,
+     "tiempo_min": 75.353
     }
    },
    "ultimo_mes": "2026-05",
@@ -3400,39 +3400,39 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 5715.8,
+     "transito_usado": 6272.1,
      "transito_observado": 7121.7,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1786,
-     "tiempo_min": 24.512
+     "saturacion": 0.196,
+     "tiempo_min": 24.513
     },
     "2025-07": {
-     "transito_usado": 6930.9,
+     "transito_usado": 6678.1,
      "transito_observado": 5664.9,
      "origen_dato": "prueba",
-     "clase": "alto",
-     "saturacion": 0.2166,
-     "tiempo_min": 24.516
+     "clase": "medio",
+     "saturacion": 0.2087,
+     "tiempo_min": 24.515
     },
     "2025-08": {
-     "transito_usado": 5691.3,
+     "transito_usado": 5656.3,
      "transito_observado": 5837.2,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1779,
+     "saturacion": 0.1768,
      "tiempo_min": 24.512
     },
     "2025-09": {
-     "transito_usado": 5767.1,
+     "transito_usado": 5759.8,
      "transito_observado": 5409.0,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1802,
+     "saturacion": 0.18,
      "tiempo_min": 24.512
     },
     "2025-10": {
-     "transito_usado": 5800.1,
+     "transito_usado": 5802.3,
      "transito_observado": 6410.0,
      "origen_dato": "prueba",
      "clase": "medio",
@@ -3440,156 +3440,156 @@
      "tiempo_min": 24.512
     },
     "2025-11": {
-     "transito_usado": 6270.2,
+     "transito_usado": 6032.0,
      "transito_observado": 5988.2,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1959,
+     "saturacion": 0.1885,
      "tiempo_min": 24.513
     },
     "2025-12": {
-     "transito_usado": 6938.8,
+     "transito_usado": 7275.1,
      "transito_observado": 7532.3,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2168,
-     "tiempo_min": 24.516
+     "saturacion": 0.2273,
+     "tiempo_min": 24.518
     },
     "2026-01": {
-     "transito_usado": 7356.3,
+     "transito_usado": 7208.9,
      "transito_observado": 7521.4,
      "origen_dato": "prueba",
      "clase": "alto",
-     "saturacion": 0.2299,
-     "tiempo_min": 24.518
+     "saturacion": 0.2253,
+     "tiempo_min": 24.517
     },
     "2026-02": {
-     "transito_usado": 6078.1,
+     "transito_usado": 5428.8,
      "transito_observado": 5243.3,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1899,
-     "tiempo_min": 24.513
+     "saturacion": 0.1697,
+     "tiempo_min": 24.511
     },
     "2026-03": {
-     "transito_usado": 5379.4,
+     "transito_usado": 5098.7,
      "transito_observado": 5827.5,
      "origen_dato": "prueba",
      "clase": "medio",
-     "saturacion": 0.1681,
-     "tiempo_min": 24.511
+     "saturacion": 0.1593,
+     "tiempo_min": 24.51
     },
     "2026-04": {
-     "transito_usado": 5655.4,
+     "transito_usado": 5712.3,
      "transito_observado": 6168.5,
      "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1785,
+     "tiempo_min": 24.512
+    },
+    "2026-05": {
+     "transito_usado": 5545.5,
+     "transito_observado": 5640.6,
+     "origen_dato": "prueba",
+     "clase": "medio",
+     "saturacion": 0.1733,
+     "tiempo_min": 24.511
+    },
+    "2026-06": {
+     "transito_usado": 6796.0,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2124,
+     "tiempo_min": 24.515
+    },
+    "2026-07": {
+     "transito_usado": 6116.8,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1912,
+     "tiempo_min": 24.513
+    },
+    "2026-08": {
+     "transito_usado": 6081.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1901,
+     "tiempo_min": 24.513
+    },
+    "2026-09": {
+     "transito_usado": 5785.3,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1808,
+     "tiempo_min": 24.512
+    },
+    "2026-10": {
+     "transito_usado": 6254.7,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.1955,
+     "tiempo_min": 24.513
+    },
+    "2026-11": {
+     "transito_usado": 6145.2,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "medio",
+     "saturacion": 0.192,
+     "tiempo_min": 24.513
+    },
+    "2026-12": {
+     "transito_usado": 7206.2,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2252,
+     "tiempo_min": 24.517
+    },
+    "2027-01": {
+     "transito_usado": 7299.3,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
+     "clase": "alto",
+     "saturacion": 0.2281,
+     "tiempo_min": 24.518
+    },
+    "2027-02": {
+     "transito_usado": 5654.3,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
      "clase": "medio",
      "saturacion": 0.1767,
      "tiempo_min": 24.512
     },
-    "2026-05": {
-     "transito_usado": 5592.2,
-     "transito_observado": 5640.6,
-     "origen_dato": "prueba",
+    "2027-03": {
+     "transito_usado": 5518.4,
+     "transito_observado": null,
+     "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1748,
+     "saturacion": 0.1724,
      "tiempo_min": 24.511
     },
-    "2026-06": {
-     "transito_usado": 6406.1,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2002,
-     "tiempo_min": 24.514
-    },
-    "2026-07": {
-     "transito_usado": 6321.7,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1976,
-     "tiempo_min": 24.514
-    },
-    "2026-08": {
-     "transito_usado": 6266.2,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1958,
-     "tiempo_min": 24.513
-    },
-    "2026-09": {
-     "transito_usado": 6081.4,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.19,
-     "tiempo_min": 24.513
-    },
-    "2026-10": {
-     "transito_usado": 6518.3,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.2037,
-     "tiempo_min": 24.514
-    },
-    "2026-11": {
-     "transito_usado": 6466.9,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.2021,
-     "tiempo_min": 24.514
-    },
-    "2026-12": {
-     "transito_usado": 7496.3,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2343,
-     "tiempo_min": 24.519
-    },
-    "2027-01": {
-     "transito_usado": 7429.3,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "alto",
-     "saturacion": 0.2322,
-     "tiempo_min": 24.519
-    },
-    "2027-02": {
-     "transito_usado": 6077.0,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1899,
-     "tiempo_min": 24.513
-    },
-    "2027-03": {
-     "transito_usado": 6154.6,
-     "transito_observado": null,
-     "origen_dato": "pronostico",
-     "clase": "medio",
-     "saturacion": 0.1923,
-     "tiempo_min": 24.513
-    },
     "2027-04": {
-     "transito_usado": 5960.7,
+     "transito_usado": 5900.1,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1863,
+     "saturacion": 0.1844,
      "tiempo_min": 24.512
     },
     "2027-05": {
-     "transito_usado": 5650.0,
+     "transito_usado": 5604.6,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "medio",
-     "saturacion": 0.1766,
-     "tiempo_min": 24.512
+     "saturacion": 0.1751,
+     "tiempo_min": 24.511
     }
    },
    "ultimo_mes": "2026-05",
@@ -3606,195 +3606,195 @@
    "capacidad_veh_h": 3200,
    "meses": {
     "2025-06": {
-     "transito_usado": 1131.3,
+     "transito_usado": 1130.2,
      "transito_observado": 1258.8,
      "origen_dato": "prueba",
      "clase": "bajo",
-     "saturacion": 0.0354,
+     "saturacion": 0.0353,
      "tiempo_min": 106.452
     },
     "2025-07": {
-     "transito_usado": 1290.3,
+     "transito_usado": 1210.6,
      "transito_observado": 1192.9,
      "origen_dato": "prueba",
      "clase": "bajo",
-     "saturacion": 0.0403,
+     "saturacion": 0.0378,
      "tiempo_min": 106.452
     },
     "2025-08": {
-     "transito_usado": 1184.5,
+     "transito_usado": 1197.4,
      "transito_observado": 1230.6,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.037,
-     "tiempo_min": 106.452
-    },
-    "2025-09": {
-     "transito_usado": 1202.3,
-     "transito_observado": 1131.1,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0376,
-     "tiempo_min": 106.452
-    },
-    "2025-10": {
-     "transito_usado": 1230.7,
-     "transito_observado": 1343.7,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0385,
-     "tiempo_min": 106.452
-    },
-    "2025-11": {
-     "transito_usado": 1330.4,
-     "transito_observado": 1277.9,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0416,
-     "tiempo_min": 106.452
-    },
-    "2025-12": {
-     "transito_usado": 1512.6,
-     "transito_observado": 1717.1,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0473,
-     "tiempo_min": 106.452
-    },
-    "2026-01": {
-     "transito_usado": 1705.5,
-     "transito_observado": 2009.4,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0533,
-     "tiempo_min": 106.452
-    },
-    "2026-02": {
-     "transito_usado": 1560.8,
-     "transito_observado": 1202.5,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0488,
-     "tiempo_min": 106.452
-    },
-    "2026-03": {
-     "transito_usado": 1250.3,
-     "transito_observado": 1267.8,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0391,
-     "tiempo_min": 106.452
-    },
-    "2026-04": {
-     "transito_usado": 1276.4,
-     "transito_observado": 1298.2,
-     "origen_dato": "prueba",
-     "clase": "bajo",
-     "saturacion": 0.0399,
-     "tiempo_min": 106.452
-    },
-    "2026-05": {
-     "transito_usado": 1197.1,
-     "transito_observado": 1183.1,
      "origen_dato": "prueba",
      "clase": "bajo",
      "saturacion": 0.0374,
      "tiempo_min": 106.452
     },
+    "2025-09": {
+     "transito_usado": 1122.1,
+     "transito_observado": 1131.1,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0351,
+     "tiempo_min": 106.452
+    },
+    "2025-10": {
+     "transito_usado": 1205.5,
+     "transito_observado": 1343.7,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0377,
+     "tiempo_min": 106.452
+    },
+    "2025-11": {
+     "transito_usado": 1291.0,
+     "transito_observado": 1277.9,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0403,
+     "tiempo_min": 106.452
+    },
+    "2025-12": {
+     "transito_usado": 1463.2,
+     "transito_observado": 1717.1,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0457,
+     "tiempo_min": 106.452
+    },
+    "2026-01": {
+     "transito_usado": 1837.1,
+     "transito_observado": 2009.4,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0574,
+     "tiempo_min": 106.452
+    },
+    "2026-02": {
+     "transito_usado": 1241.8,
+     "transito_observado": 1202.5,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0388,
+     "tiempo_min": 106.452
+    },
+    "2026-03": {
+     "transito_usado": 1199.3,
+     "transito_observado": 1267.8,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0375,
+     "tiempo_min": 106.452
+    },
+    "2026-04": {
+     "transito_usado": 1401.3,
+     "transito_observado": 1298.2,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0438,
+     "tiempo_min": 106.452
+    },
+    "2026-05": {
+     "transito_usado": 1191.2,
+     "transito_observado": 1183.1,
+     "origen_dato": "prueba",
+     "clase": "bajo",
+     "saturacion": 0.0372,
+     "tiempo_min": 106.452
+    },
     "2026-06": {
-     "transito_usado": 1338.0,
+     "transito_usado": 1259.7,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0418,
+     "saturacion": 0.0394,
      "tiempo_min": 106.452
     },
     "2026-07": {
-     "transito_usado": 1352.8,
+     "transito_usado": 1260.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0423,
+     "saturacion": 0.0394,
      "tiempo_min": 106.452
     },
     "2026-08": {
-     "transito_usado": 1354.2,
+     "transito_usado": 1279.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0423,
+     "saturacion": 0.04,
      "tiempo_min": 106.452
     },
     "2026-09": {
-     "transito_usado": 1323.1,
+     "transito_usado": 1234.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0413,
+     "saturacion": 0.0386,
      "tiempo_min": 106.452
     },
     "2026-10": {
-     "transito_usado": 1430.4,
+     "transito_usado": 1280.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0447,
+     "saturacion": 0.04,
      "tiempo_min": 106.452
     },
     "2026-11": {
-     "transito_usado": 1433.7,
+     "transito_usado": 1251.4,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0448,
+     "saturacion": 0.0391,
      "tiempo_min": 106.452
     },
     "2026-12": {
-     "transito_usado": 1692.2,
+     "transito_usado": 1468.0,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0529,
+     "saturacion": 0.0459,
      "tiempo_min": 106.452
     },
     "2027-01": {
-     "transito_usado": 1739.8,
+     "transito_usado": 1727.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0544,
+     "saturacion": 0.054,
      "tiempo_min": 106.452
     },
     "2027-02": {
-     "transito_usado": 1420.1,
+     "transito_usado": 1186.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0444,
+     "saturacion": 0.0371,
      "tiempo_min": 106.452
     },
     "2027-03": {
-     "transito_usado": 1438.7,
+     "transito_usado": 1218.5,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.045,
+     "saturacion": 0.0381,
      "tiempo_min": 106.452
     },
     "2027-04": {
-     "transito_usado": 1394.4,
+     "transito_usado": 1291.9,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0436,
+     "saturacion": 0.0404,
      "tiempo_min": 106.452
     },
     "2027-05": {
-     "transito_usado": 1323.2,
+     "transito_usado": 1237.8,
      "transito_observado": null,
      "origen_dato": "pronostico",
      "clase": "bajo",
-     "saturacion": 0.0414,
+     "saturacion": 0.0387,
      "tiempo_min": 106.452
     }
    },

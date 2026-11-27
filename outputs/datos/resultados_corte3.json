@@ -43,7 +43,7 @@
  ],
  "regresion": {
   "objetivo": "logaritmo natural del tránsito diario",
-  "mejor": "Regresión lineal",
+  "mejor": "Bosque aleatorio",
   "modelos": {
    "Persistencia (mes anterior)": {
     "tipo": "referencia",
@@ -121,100 +121,123 @@
      "error_porcentual_mediano": 5.57178045363169,
      "error_porcentual_medio": 8.163838035367915
     }
+   },
+   "Bosque aleatorio": {
+    "tipo": "modelo",
+    "hiperparametros": {
+     "n_estimators": 300,
+     "min_samples_leaf": 1,
+     "max_features": 0.5
+    },
+    "combinaciones_probadas": 6,
+    "validacion": {
+     "mae": 377.0717665806025,
+     "rmse": 711.3733417831747,
+     "r2": 0.9839663448088065,
+     "error_porcentual_mediano": 4.396567996787747,
+     "error_porcentual_medio": 6.662506359280629
+    },
+    "prueba": {
+     "mae": 358.80828296718977,
+     "rmse": 669.2731434567437,
+     "r2": 0.988019596690225,
+     "error_porcentual_mediano": 3.944687482290326,
+     "error_porcentual_medio": 6.480095663200511
+    }
    }
   },
   "importancias": {
-   "log_rezago_1": 0.6029358374563241,
-   "log_rezago_12": 0.08398758692188585,
-   "log_rezago_3": 0.06465702718726782,
-   "mes_del_anio": 0.040625718245259235,
-   "log_rezago_2": 0.020655761273712145,
-   "dias_mes": 0.0060256700336529505,
-   "log_rezago_13": 0.0012278248014068501,
-   "participacion_carga_rezago_1": 3.944837706172655e-05
+   "log_rezago_1": 0.5403351055183359,
+   "log_rezago_2": 0.0708256178582736,
+   "log_rezago_12": 0.05883103147247739,
+   "log_rezago_3": 0.03802981404729047,
+   "log_rezago_13": 0.012620100856259284,
+   "mes_del_anio": 0.00911804669123121,
+   "dias_mes": 0.0034287043245267877,
+   "participacion_carga_rezago_1": 0.0020558136491398925
   },
   "error_por_horizonte": [
    {
     "horizonte": 1,
     "peajes": 122,
-    "modelo": 5.114855703864554,
+    "modelo": 4.5212517545865305,
     "persistencia": 9.430085866450097,
     "estacional": 6.361393797753366
    },
    {
     "horizonte": 2,
     "peajes": 122,
-    "modelo": 6.150838127904913,
+    "modelo": 4.434586665995866,
     "persistencia": 7.480596660991068,
     "estacional": 6.306399295620121
    },
    {
     "horizonte": 3,
     "peajes": 122,
-    "modelo": 4.4783029485115655,
+    "modelo": 4.991738570186111,
     "persistencia": 8.242111355915826,
     "estacional": 5.641115650012223
    },
    {
     "horizonte": 4,
     "peajes": 121,
-    "modelo": 5.0799545087358124,
+    "modelo": 5.490070126040001,
     "persistencia": 5.073815107225206,
     "estacional": 10.03588428294347
    },
    {
     "horizonte": 5,
     "peajes": 121,
-    "modelo": 6.488650096731561,
+    "modelo": 6.29114496564296,
     "persistencia": 11.095238003123384,
     "estacional": 6.7668124220262555
    },
    {
     "horizonte": 6,
     "peajes": 121,
-    "modelo": 5.248625353691642,
+    "modelo": 6.47078307158146,
     "persistencia": 9.991237367496739,
     "estacional": 6.021547543189075
    },
    {
     "horizonte": 7,
     "peajes": 121,
-    "modelo": 9.72429040795411,
+    "modelo": 6.303133819229627,
     "persistencia": 18.649637266820374,
     "estacional": 4.646258243047953
    },
    {
     "horizonte": 8,
     "peajes": 121,
-    "modelo": 9.516018212900319,
+    "modelo": 6.300401999426628,
     "persistencia": 18.235457950939495,
     "estacional": 5.513209034541345
    },
    {
     "horizonte": 9,
     "peajes": 120,
-    "modelo": 6.228567892310092,
+    "modelo": 5.713169769587633,
     "persistencia": 5.941055681604214,
     "estacional": 5.731416262892183
    },
    {
     "horizonte": 10,
     "peajes": 120,
-    "modelo": 5.8387718854345465,
+    "modelo": 7.378348965103407,
     "persistencia": 8.944059862047164,
     "estacional": 7.786775567851863
    },
    {
     "horizonte": 11,
     "peajes": 121,
-    "modelo": 8.894433742976391,
+    "modelo": 6.825885427283955,
     "persistencia": 10.05656104284645,
     "estacional": 4.236290635517666
    },
    {
     "horizonte": 12,
     "peajes": 119,
-    "modelo": 8.319434077182471,
+    "modelo": 6.154294101326899,
     "persistencia": 7.087042868374695,
     "estacional": 7.087042868374695
    }
@@ -230,7 +253,7 @@
    "medio",
    "alto"
   ],
-  "mejor": "Árbol de decisión",
+  "mejor": "Bosque aleatorio",
   "modelos": {
    "Persistencia (clase del mes anterior)": {
     "tipo": "referencia",
@@ -497,47 +520,137 @@
      ]
     }
    },
-   "Clase a partir de la regresión": {
-    "tipo": "derivado",
-    "hiperparametros": {},
-    "prueba": {
-     "exactitud": 0.9439507860560492,
-     "f1_macro": 0.9444410894925769,
+   "Bosque aleatorio": {
+    "tipo": "modelo",
+    "hiperparametros": {
+     "n_estimators": 300,
+     "min_samples_leaf": 5
+    },
+    "combinaciones_probadas": 3,
+    "validacion": {
+     "exactitud": 0.9569313593539704,
+     "f1_macro": 0.9576422779513157,
      "por_clase": {
       "bajo": {
-       "precision": 0.9508196721311475,
-       "exhaustividad": 0.9463869463869464,
-       "f1": 0.9485981308411215,
+       "precision": 0.9483870967741935,
+       "exhaustividad": 0.9735099337748344,
+       "f1": 0.9607843137254902,
+       "casos": 453
+      },
+      "medio": {
+       "precision": 0.9623352165725048,
+       "exhaustividad": 0.9207207207207208,
+       "f1": 0.9410681399631676,
+       "casos": 555
+      },
+      "alto": {
+       "precision": 0.9591836734693877,
+       "exhaustividad": 0.9832635983263598,
+       "f1": 0.9710743801652892,
+       "casos": 478
+      }
+     },
+     "matriz_confusion": [
+      [
+       441,
+       12,
+       0
+      ],
+      [
+       24,
+       511,
+       20
+      ],
+      [
+       0,
+       8,
+       470
+      ]
+     ]
+    },
+    "prueba": {
+     "exactitud": 0.9453178400546821,
+     "f1_macro": 0.945722404500127,
+     "por_clase": {
+      "bajo": {
+       "precision": 0.9403669724770642,
+       "exhaustividad": 0.9557109557109557,
+       "f1": 0.9479768786127167,
        "casos": 429
       },
       "medio": {
-       "precision": 0.9150943396226415,
+       "precision": 0.9185606060606061,
        "exhaustividad": 0.9291187739463601,
-       "f1": 0.9220532319391636,
+       "f1": 0.9238095238095239,
        "casos": 522
       },
       "alto": {
-       "precision": 0.9683794466403162,
-       "exhaustividad": 0.95703125,
-       "f1": 0.962671905697446,
+       "precision": 0.9779559118236473,
+       "exhaustividad": 0.953125,
+       "f1": 0.9653808110781404,
        "casos": 512
       }
      },
      "matriz_confusion": [
       [
-       406,
-       23,
+       410,
+       19,
        0
       ],
       [
-       21,
+       26,
        485,
-       16
+       11
       ],
       [
        0,
-       22,
-       490
+       24,
+       488
+      ]
+     ]
+    }
+   },
+   "Clase a partir de la regresión": {
+    "tipo": "derivado",
+    "hiperparametros": {},
+    "prueba": {
+     "exactitud": 0.9419002050580998,
+     "f1_macro": 0.9426441468391995,
+     "por_clase": {
+      "bajo": {
+       "precision": 0.9406392694063926,
+       "exhaustividad": 0.9603729603729604,
+       "f1": 0.9504036908881199,
+       "casos": 429
+      },
+      "medio": {
+       "precision": 0.911487758945386,
+       "exhaustividad": 0.9272030651340997,
+       "f1": 0.9192782526115859,
+       "casos": 522
+      },
+      "alto": {
+       "precision": 0.9757085020242915,
+       "exhaustividad": 0.94140625,
+       "f1": 0.9582504970178927,
+       "casos": 512
+      }
+     },
+     "matriz_confusion": [
+      [
+       412,
+       17,
+       0
+      ],
+      [
+       26,
+       484,
+       12
+      ],
+      [
+       0,
+       30,
+       482
       ]
      ]
     }
@@ -620,9 +733,9 @@
  },
  "tiempo": {
   "casos_prueba": 162,
-  "mae_min": 0.026826292499221194,
-  "error_maximo_min": 1.1287484806933605,
-  "error_porcentual_medio": 0.03659936638946397,
+  "mae_min": 0.018714263288138046,
+  "error_maximo_min": 0.7447484806933602,
+  "error_porcentual_medio": 0.025502782316886456,
   "filas_tramo_mes": 2450,
   "saturacion_mediana": 0.1761,
   "saturacion_maxima": 0.6704,

@@ -512,7 +512,7 @@ def lecturas(d, c):
     lectura(
         "regresion",
         "(a) error absoluto medio en la prueba de las dos referencias "
-        "(gris) y de los dos modelos; (b) tránsito real contra "
+        "(gris) y de los tres modelos; (b) tránsito real contra "
         "predicho del modelo elegido, en escala logarítmica.",
         f"el {c['MejorRegresor'].lower()} tiene el menor error, "
         f"{c['MaeMejor']} vehículos por día, un {c['MejoraMae']}\\,\\% "
@@ -522,7 +522,7 @@ def lecturas(d, c):
         "que ninguna de las dos referencias hace por separado.")
     lectura(
         "clasificacion",
-        "(a) exactitud en la prueba de la referencia, los dos "
+        "(a) exactitud en la prueba de la referencia, los tres "
         "clasificadores y la clase derivada de la regresión; (b) matriz "
         "de confusión del clasificador elegido.",
         f"el {c['MejorClasificador'].lower()} acierta el "
@@ -569,7 +569,7 @@ def lecturas(d, c):
         "una fila por método; MAE val. es el error absoluto medio en la "
         "validación y las demás columnas son de la prueba; EPM es el error "
         "porcentual mediano.",
-        "los dos modelos superan a las dos referencias en MAE en la "
+        "los tres modelos superan a las dos referencias en MAE en la "
         f"prueba; el {c['MejorRegresor'].lower()} es el mejor en "
         f"validación y en prueba, con $R^2 = {c['RdosMejor']}$.",
         "el $R^2$ es alto incluso en las referencias porque el tránsito "

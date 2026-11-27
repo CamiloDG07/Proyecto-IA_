@@ -328,7 +328,8 @@ modelo solo aporta si las supera.
 \section{Regresión}
 \label{sec:regresion}
 
-Se compararon dos modelos: regresión lineal y árbol de decisión. El objetivo es el logaritmo del
+Se compararon tres modelos: regresión lineal, árbol de decisión y bosque
+aleatorio. El objetivo es el logaritmo del
 tránsito diario; las métricas se calculan sobre el tránsito, en vehículos por
 día.
 
@@ -364,18 +365,19 @@ vehículos por día y un error porcentual mediano de \ctEpmMejor\,\%.
 \item La persistencia tiene \ctMaePersistencia{} y la estacional
 \ctMaeEstacional. El modelo reduce el error un \ctMejoraMae\,\% frente a la
 mejor referencia de la prueba.
-\item El árbol de decisión (\ctMaeArbol) también supera a las dos
-referencias, pero queda por detrás de la regresión lineal (\ctMaeLineal): con
-rezagos en logaritmo, la relación es casi lineal.
+\item La regresión lineal (\ctMaeLineal) queda por delante del árbol
+(\ctMaeArbol): con rezagos en logaritmo, la relación es casi lineal. El bosque
+aleatorio, que promedia muchos árboles, supera a los dos.
 \end{itemize}
 
 \textbf{Pronóstico a varios meses.} Para los meses posteriores al último dato
 no hay rezagos observados. El pronóstico es recursivo: cada mes predicho
 entra como rezago del siguiente. Se midió lanzándolo al inicio de la prueba
 y comparándolo con lo que pasó después: el error porcentual mediano del modelo
-pasa de \ctHorizonteUno\,\% a un mes a \ctHorizonteDoce\,\% a doce, y a ese
-horizonte la referencia estacional (\ctEstacionalDoce\,\%) ya lo alcanza. Por
-eso el pronóstico de la red se rotula como pronóstico.
+pasa de \ctHorizonteUno\,\% a un mes a \ctHorizonteDoce\,\% a doce, frente a
+\ctEstacionalDoce\,\% de la referencia estacional a doce meses. El error
+crece con el horizonte, por eso el pronóstico de la red se rotula como
+pronóstico.
 
 \section{Clasificación}
 \label{sec:clasificacion}
@@ -391,7 +393,7 @@ Los cortes son los terciles del entrenamiento y quedan fijos. Mide la demanda
 del tramo, no su saturación; la saturación se trata en la
 Sección~\ref{sec:tiempo}.
 
-Se compararon regresión logística y árbol de decisión, con
+Se compararon regresión logística, árbol de decisión y bosque aleatorio, con
 los mismos predictores y la misma partición. La selección usa el F1 macro en
 la validación.
 
@@ -428,8 +430,7 @@ macro de \ctFunoMejor\,\%.
 modelo es de pocos puntos porque el nivel de un peaje cambia poco de un mes a
 otro.
 \item Convertir en clase la predicción de la regresión da
-\ctExactitudDerivada\,\%, algo más que el clasificador. Los dos caminos son
-coherentes y ambos superan a la persistencia.
+\ctExactitudDerivada\,\%, casi lo mismo. Los dos caminos son coherentes.
 \item Ningún error confunde bajo con alto (\ctErroresExtremos{} casos).
 \end{itemize}
 
@@ -745,7 +746,7 @@ un dato real de tránsito (ANI, \ctFilasCrudas{} filas) y una estimación de
 tiempo con supuestos declarados, en lugar de datos simulados.
 \item La regresión predice el tránsito del mes siguiente con un MAE de
 \ctMaeMejor{} vehículos por día, un \ctMejoraMae\,\% menos que la
-persistencia. Los dos modelos superan a las dos referencias.
+persistencia. Los tres modelos superan a las dos referencias.
 \item La clasificación del nivel de tránsito acierta el
 \ctExactitudMejor\,\% frente al \ctExactitudPersistencia\,\% de la
 persistencia. La ganancia es corta porque el nivel de un corredor es estable.
